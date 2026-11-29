@@ -56,6 +56,8 @@ class ComposerStaticInitca1b7ba128d5391e495b068f36b1c726
         'BitApps\\Integrations\\Actions\\Airtable\\AirtableController' => __DIR__ . '/../..' . '/backend/Actions/Airtable/AirtableController.php',
         'BitApps\\Integrations\\Actions\\Airtable\\RecordApiHelper' => __DIR__ . '/../..' . '/backend/Actions/Airtable/RecordApiHelper.php',
         'BitApps\\Integrations\\Actions\\Albato\\AlbatoController' => __DIR__ . '/../..' . '/backend/Actions/Albato/AlbatoController.php',
+        'BitApps\\Integrations\\Actions\\AmeliaBooking\\AmeliaBookingController' => __DIR__ . '/../..' . '/backend/Actions/AmeliaBooking/AmeliaBookingController.php',
+        'BitApps\\Integrations\\Actions\\AmeliaBooking\\RecordApiHelper' => __DIR__ . '/../..' . '/backend/Actions/AmeliaBooking/RecordApiHelper.php',
         'BitApps\\Integrations\\Actions\\AntApps\\AntAppsController' => __DIR__ . '/../..' . '/backend/Actions/AntApps/AntAppsController.php',
         'BitApps\\Integrations\\Actions\\Asana\\AsanaController' => __DIR__ . '/../..' . '/backend/Actions/Asana/AsanaController.php',
         'BitApps\\Integrations\\Actions\\Asana\\RecordApiHelper' => __DIR__ . '/../..' . '/backend/Actions/Asana/RecordApiHelper.php',

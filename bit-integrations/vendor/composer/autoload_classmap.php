@@ -23,6 +23,8 @@ return array(
     'BitApps\\Integrations\\Actions\\Airtable\\AirtableController' => $baseDir . '/backend/Actions/Airtable/AirtableController.php',
     'BitApps\\Integrations\\Actions\\Airtable\\RecordApiHelper' => $baseDir . '/backend/Actions/Airtable/RecordApiHelper.php',
     'BitApps\\Integrations\\Actions\\Albato\\AlbatoController' => $baseDir . '/backend/Actions/Albato/AlbatoController.php',
+    'BitApps\\Integrations\\Actions\\AmeliaBooking\\AmeliaBookingController' => $baseDir . '/backend/Actions/AmeliaBooking/AmeliaBookingController.php',
+    'BitApps\\Integrations\\Actions\\AmeliaBooking\\RecordApiHelper' => $baseDir . '/backend/Actions/AmeliaBooking/RecordApiHelper.php',
     'BitApps\\Integrations\\Actions\\AntApps\\AntAppsController' => $baseDir . '/backend/Actions/AntApps/AntAppsController.php',
     'BitApps\\Integrations\\Actions\\Asana\\AsanaController' => $baseDir . '/backend/Actions/Asana/AsanaController.php',
     'BitApps\\Integrations\\Actions\\Asana\\RecordApiHelper' => $baseDir . '/backend/Actions/Asana/RecordApiHelper.php',
