@@ -2350,6 +2350,222 @@ $bit_integrations_i18n_strings = array(
 
     'Details Only' => __('Details Only', 'bit-integrations'),
 
+    'Some field map rows are empty. Map each row or remove it.' => __('Some field map rows are empty. Map each row or remove it.', 'bit-integrations'),
+
+    'Install and activate the Bookit plugin to use this integration.' => __('Install and activate the Bookit plugin to use this integration.', 'bit-integrations'),
+
+    'Services fetched successfully.' => __('Services fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the services. Try again.' => __('Could not fetch the services. Try again.', 'bit-integrations'),
+
+    'Staff members fetched successfully.' => __('Staff members fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the staff members. Try again.' => __('Could not fetch the staff members. Try again.', 'bit-integrations'),
+
+    'Customers fetched successfully.' => __('Customers fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the customers. Try again.' => __('Could not fetch the customers. Try again.', 'bit-integrations'),
+
+    'Categories fetched successfully.' => __('Categories fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the categories. Try again.' => __('Could not fetch the categories. Try again.', 'bit-integrations'),
+
+    'Payment methods fetched successfully.' => __('Payment methods fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the payment methods. Try again.' => __('Could not fetch the payment methods. Try again.', 'bit-integrations'),
+
+    'WordPress users fetched successfully.' => __('WordPress users fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the WordPress users. Try again.' => __('Could not fetch the WordPress users. Try again.', 'bit-integrations'),
+
+    'Service is not selected. Select a service.' => __('Service is not selected. Select a service.', 'bit-integrations'),
+
+    'Staff member is not selected. Select a staff member.' => __('Staff member is not selected. Select a staff member.', 'bit-integrations'),
+
+    'Status is not selected. Select a status.' => __('Status is not selected. Select a status.', 'bit-integrations'),
+
+    'Payment status is not selected. Select a payment status.' => __('Payment status is not selected. Select a payment status.', 'bit-integrations'),
+
+    'Weekdays are not selected. Select one or more weekdays.' => __('Weekdays are not selected. Select one or more weekdays.', 'bit-integrations'),
+
+    'Category is not selected. Select a category.' => __('Category is not selected. Select a category.', 'bit-integrations'),
+
+    'Action is not selected. Select an action.' => __('Action is not selected. Select an action.', 'bit-integrations'),
+
+    'Customer is not selected. Select a customer in Utilities or map the customer email.' => __('Customer is not selected. Select a customer in Utilities or map the customer email.', 'bit-integrations'),
+
+    'Refresh Services' => __('Refresh Services', 'bit-integrations'),
+
+    'Staff Member:' => __('Staff Member:', 'bit-integrations'),
+
+    'Refresh Staff Members' => __('Refresh Staff Members', 'bit-integrations'),
+
+    'Weekdays:' => __('Weekdays:', 'bit-integrations'),
+
+    'Refresh Categories' => __('Refresh Categories', 'bit-integrations'),
+
+    'Bookit Fields' => __('Bookit Fields', 'bit-integrations'),
+
+    'Update Appointment' => __('Update Appointment', 'bit-integrations'),
+
+    'Change Appointment Status' => __('Change Appointment Status', 'bit-integrations'),
+
+    'Update Payment Status' => __('Update Payment Status', 'bit-integrations'),
+
+    'Create Staff Member' => __('Create Staff Member', 'bit-integrations'),
+
+    'Update Staff Member' => __('Update Staff Member', 'bit-integrations'),
+
+    'Delete Staff Member' => __('Delete Staff Member', 'bit-integrations'),
+
+    'Assign Service to Staff Member' => __('Assign Service to Staff Member', 'bit-integrations'),
+
+    'Remove Service from Staff Member' => __('Remove Service from Staff Member', 'bit-integrations'),
+
+    'Update Staff Working Hours' => __('Update Staff Working Hours', 'bit-integrations'),
+
+    'Update Service' => __('Update Service', 'bit-integrations'),
+
+    'Staff ID' => __('Staff ID', 'bit-integrations'),
+
+    'Date' => __('Date', 'bit-integrations'),
+
+    'Start Time' => __('Start Time', 'bit-integrations'),
+
+    'End Time' => __('End Time', 'bit-integrations'),
+
+    'Full Name' => __('Full Name', 'bit-integrations'),
+
+    'Duration (Minutes)' => __('Duration (Minutes)', 'bit-integrations'),
+
+    'Customer Email' => __('Customer Email', 'bit-integrations'),
+
+    'Customer Full Name' => __('Customer Full Name', 'bit-integrations'),
+
+    'Customer Phone' => __('Customer Phone', 'bit-integrations'),
+
+    'Comment' => __('Comment', 'bit-integrations'),
+
+    'Reason' => __('Reason', 'bit-integrations'),
+
+    'Break Start' => __('Break Start', 'bit-integrations'),
+
+    'Break End' => __('Break End', 'bit-integrations'),
+
+    'Use the YYYY-MM-DD date format and the 24-hour HH:MM time format, for example 2026-12-24 and 14:30.' => __('Use the YYYY-MM-DD date format and the 24-hour HH:MM time format, for example 2026-12-24 and 14:30.', 'bit-integrations'),
+
+    'Leave a field empty to keep the current value.' => __('Leave a field empty to keep the current value.', 'bit-integrations'),
+
+    'Use 9 to 14 digits for the phone. A + sign is optional.' => __('Use 9 to 14 digits for the phone. A + sign is optional.', 'bit-integrations'),
+
+    'A customer is required. Select a customer in Utilities, or map the customer email. If no customer has the email, Bookit creates one, so map the customer full name too.' => __('A customer is required. Select a customer in Utilities, or map the customer email. If no customer has the email, Bookit creates one, so map the customer full name too.', 'bit-integrations'),
+
+    'Leave the end time empty to use the service duration. Leave the price empty to use the staff price.' => __('Leave the end time empty to use the service duration. Leave the price empty to use the staff price.', 'bit-integrations'),
+
+    'Use 8 to 14 digits for the customer phone. A + sign is optional.' => __('Use 8 to 14 digits for the customer phone. A + sign is optional.', 'bit-integrations'),
+
+    'When the service or staff member changes and the price is empty, the appointment gets the staff price.' => __('When the service or staff member changes and the price is empty, the appointment gets the staff price.', 'bit-integrations'),
+
+    'Bookit adds the reason to the delete emails.' => __('Bookit adds the reason to the delete emails.', 'bit-integrations'),
+
+    'Use 3 to 25 characters for the full name. The email must be unique.' => __('Use 3 to 25 characters for the full name. The email must be unique.', 'bit-integrations'),
+
+    'Map the customer ID or the customer email.' => __('Map the customer ID or the customer email.', 'bit-integrations'),
+
+    'Bookit also deletes the appointments of this customer.' => __('Bookit also deletes the appointments of this customer.', 'bit-integrations'),
+
+    'Use 3 to 50 characters for the full name.' => __('Use 3 to 50 characters for the full name.', 'bit-integrations'),
+
+    'The staff member gets working hours from Monday to Friday, 09:00 to 18:00.' => __('The staff member gets working hours from Monday to Friday, 09:00 to 18:00.', 'bit-integrations'),
+
+    'Bookit also deletes the appointments of this staff member.' => __('Bookit also deletes the appointments of this staff member.', 'bit-integrations'),
+
+    'Leave the price empty to use the service price.' => __('Leave the price empty to use the service price.', 'bit-integrations'),
+
+    'Use the 24-hour HH:MM time format, for example 14:30.' => __('Use the 24-hour HH:MM time format, for example 14:30.', 'bit-integrations'),
+
+    'Leave the start and end time empty to set a day off.' => __('Leave the start and end time empty to set a day off.', 'bit-integrations'),
+
+    'Leave the break times empty for no break.' => __('Leave the break times empty for no break.', 'bit-integrations'),
+
+    'Enter the duration in minutes from 15 to 720, in steps of 15. Leave it empty to use 15 minutes.' => __('Enter the duration in minutes from 15 to 720, in steps of 15. Leave it empty to use 15 minutes.', 'bit-integrations'),
+
+    'Enter the duration in minutes from 15 to 720, in steps of 15.' => __('Enter the duration in minutes from 15 to 720, in steps of 15.', 'bit-integrations'),
+
+    'Bookit also deletes the appointments of this service.' => __('Bookit also deletes the appointments of this service.', 'bit-integrations'),
+
+    'Use 3 to 25 characters for the name. The name must be unique.' => __('Use 3 to 25 characters for the name. The name must be unique.', 'bit-integrations'),
+
+    'Bookit also deletes the services and appointments in this category.' => __('Bookit also deletes the services and appointments in this category.', 'bit-integrations'),
+
+    'Complete' => __('Complete', 'bit-integrations'),
+
+    'Monday' => __('Monday', 'bit-integrations'),
+
+    'Tuesday' => __('Tuesday', 'bit-integrations'),
+
+    'Wednesday' => __('Wednesday', 'bit-integrations'),
+
+    'Thursday' => __('Thursday', 'bit-integrations'),
+
+    'Friday' => __('Friday', 'bit-integrations'),
+
+    'Saturday' => __('Saturday', 'bit-integrations'),
+
+    'Sunday' => __('Sunday', 'bit-integrations'),
+
+    'Send Bookit Emails' => __('Send Bookit Emails', 'bit-integrations'),
+
+    'WordPress User' => __('WordPress User', 'bit-integrations'),
+
+    'Link a WordPress user to the customer.' => __('Link a WordPress user to the customer.', 'bit-integrations'),
+
+    'Link a WordPress user to the staff member. Bookit replaces the roles of the user with the Bookit Staff role. The list does not show administrators.' => __('Link a WordPress user to the staff member. Bookit replaces the roles of the user with the Bookit Staff role. The list does not show administrators.', 'bit-integrations'),
+
+    'Customer' => __('Customer', 'bit-integrations'),
+
+    'Select an existing customer. Clear it to use the mapped customer email.' => __('Select an existing customer. Clear it to use the mapped customer email.', 'bit-integrations'),
+
+    'Set the status. The default is Pending.' => __('Set the status. The default is Pending.', 'bit-integrations'),
+
+    'Select an active payment method. The default is Pay Locally, or the first active method when Pay Locally is off.' => __('Select an active payment method. The default is Pay Locally, or the first active method when Pay Locally is off.', 'bit-integrations'),
+
+    'Set the payment status. The default is Pending. Bookit sets Complete when the price is 0.' => __('Set the payment status. The default is Pending. Bookit sets Complete when the price is 0.', 'bit-integrations'),
+
+    'Send the Bookit new appointment emails.' => __('Send the Bookit new appointment emails.', 'bit-integrations'),
+
+    'Service' => __('Service', 'bit-integrations'),
+
+    'Change the service of the appointment.' => __('Change the service of the appointment.', 'bit-integrations'),
+
+    'Staff Member' => __('Staff Member', 'bit-integrations'),
+
+    'Change the staff member. Select a staff member who provides the service.' => __('Change the staff member. Select a staff member who provides the service.', 'bit-integrations'),
+
+    'Change the status of the appointment.' => __('Change the status of the appointment.', 'bit-integrations'),
+
+    'Change the payment method of the appointment.' => __('Change the payment method of the appointment.', 'bit-integrations'),
+
+    'Change the payment status of the appointment.' => __('Change the payment status of the appointment.', 'bit-integrations'),
+
+    'Send the Bookit appointment changed emails.' => __('Send the Bookit appointment changed emails.', 'bit-integrations'),
+
+    'Send the Bookit status changed emails.' => __('Send the Bookit status changed emails.', 'bit-integrations'),
+
+    'Send Email to Customer' => __('Send Email to Customer', 'bit-integrations'),
+
+    'Send the Bookit appointment deleted email to the customer.' => __('Send the Bookit appointment deleted email to the customer.', 'bit-integrations'),
+
+    'Send Email to Staff Member' => __('Send Email to Staff Member', 'bit-integrations'),
+
+    'Send the Bookit appointment deleted email to the staff member.' => __('Send the Bookit appointment deleted email to the staff member.', 'bit-integrations'),
+
+    'Services' => __('Services', 'bit-integrations'),
+
+    'Select the services that the staff member provides at the service price.' => __('Select the services that the staff member provides at the service price.', 'bit-integrations'),
+
+    'Move the service to another category.' => __('Move the service to another category.', 'bit-integrations'),
+
     'To use Bookly integration, make sure the Bookly plugin is installed and active on your site.' => __('To use Bookly integration, make sure the Bookly plugin is installed and active on your site.', 'bit-integrations'),
 
     'Please select a Staff member to continue.' => __('Please select a Staff member to continue.', 'bit-integrations'),
@@ -2360,13 +2576,9 @@ $bit_integrations_i18n_strings = array(
 
     'Refresh Staff' => __('Refresh Staff', 'bit-integrations'),
 
-    'Refresh Services' => __('Refresh Services', 'bit-integrations'),
-
     'Refresh Statuses' => __('Refresh Statuses', 'bit-integrations'),
 
     'Bookly Fields' => __('Bookly Fields', 'bit-integrations'),
-
-    'Customer Email' => __('Customer Email', 'bit-integrations'),
 
     'Start Date' => __('Start Date', 'bit-integrations'),
 
@@ -2375,8 +2587,6 @@ $bit_integrations_i18n_strings = array(
     'Internal Note' => __('Internal Note', 'bit-integrations'),
 
     'Customer Appointment ID' => __('Customer Appointment ID', 'bit-integrations'),
-
-    'Full Name' => __('Full Name', 'bit-integrations'),
 
     'WordPress User ID' => __('WordPress User ID', 'bit-integrations'),
 
@@ -2404,10 +2614,6 @@ $bit_integrations_i18n_strings = array(
 
     'Booknetic Fields' => __('Booknetic Fields', 'bit-integrations'),
 
-    'Update Appointment' => __('Update Appointment', 'bit-integrations'),
-
-    'Change Appointment Status' => __('Change Appointment Status', 'bit-integrations'),
-
     'Complete Payment' => __('Complete Payment', 'bit-integrations'),
 
     'Assign Customer Category' => __('Assign Customer Category', 'bit-integrations'),
@@ -2431,8 +2637,6 @@ $bit_integrations_i18n_strings = array(
     'Duplicate Location' => __('Duplicate Location', 'bit-integrations'),
 
     'Set Location Status' => __('Set Location Status', 'bit-integrations'),
-
-    'Update Service' => __('Update Service', 'bit-integrations'),
 
     'Duplicate Service' => __('Duplicate Service', 'bit-integrations'),
 
@@ -2465,8 +2669,6 @@ $bit_integrations_i18n_strings = array(
     'Delete Service Category' => __('Delete Service Category', 'bit-integrations'),
 
     'Create In-App Notification' => __('Create In-App Notification', 'bit-integrations'),
-
-    'Staff ID' => __('Staff ID', 'bit-integrations'),
 
     'Location ID' => __('Location ID', 'bit-integrations'),
 
@@ -2550,19 +2752,13 @@ $bit_integrations_i18n_strings = array(
 
     'Fixed Amount' => __('Fixed Amount', 'bit-integrations'),
 
-    'Service' => __('Service', 'bit-integrations'),
-
     'Staff' => __('Staff', 'bit-integrations'),
-
-    'Customer' => __('Customer', 'bit-integrations'),
 
     'Customer Category' => __('Customer Category', 'bit-integrations'),
 
     'Locations' => __('Locations', 'bit-integrations'),
 
     'Service Category' => __('Service Category', 'bit-integrations'),
-
-    'WordPress User' => __('WordPress User', 'bit-integrations'),
 
     'Set the payment method' => __('Set the payment method', 'bit-integrations'),
 
@@ -2587,8 +2783,6 @@ $bit_integrations_i18n_strings = array(
     'Set the customer category' => __('Set the customer category', 'bit-integrations'),
 
     'Set the locations' => __('Set the locations', 'bit-integrations'),
-
-    'Services' => __('Services', 'bit-integrations'),
 
     'Set the services' => __('Set the services', 'bit-integrations'),
 
@@ -2673,8 +2867,6 @@ $bit_integrations_i18n_strings = array(
     'Refresh Professions' => __('Refresh Professions', 'bit-integrations'),
 
     'Top Category:' => __('Top Category:', 'bit-integrations'),
-
-    'Refresh Categories' => __('Refresh Categories', 'bit-integrations'),
 
     'Post Type:' => __('Post Type:', 'bit-integrations'),
 
@@ -3055,6 +3247,100 @@ $bit_integrations_i18n_strings = array(
     'Abandoned' => __('Abandoned', 'bit-integrations'),
 
     'Lost' => __('Lost', 'bit-integrations'),
+
+    'Make Default' => __('Make Default', 'bit-integrations'),
+
+    'Use this template for new recovery emails' => __('Use this template for new recovery emails', 'bit-integrations'),
+
+    'To use this integration, install and activate the Cart Rebound plugin on your site.' => __('To use this integration, install and activate the Cart Rebound plugin on your site.', 'bit-integrations'),
+
+    'The templates are loaded.' => __('The templates are loaded.', 'bit-integrations'),
+
+    'The templates did not load. Try again.' => __('The templates did not load. Try again.', 'bit-integrations'),
+
+    'The coupons are loaded.' => __('The coupons are loaded.', 'bit-integrations'),
+
+    'The coupons did not load. Try again.' => __('The coupons did not load. Try again.', 'bit-integrations'),
+
+    'Select a status to continue.' => __('Select a status to continue.', 'bit-integrations'),
+
+    'Map a field to update, select a coupon or select Make Default to continue.' => __('Map a field to update, select a coupon or select Make Default to continue.', 'bit-integrations'),
+
+    '(optional)' => __('(optional)', 'bit-integrations'),
+
+    'Template' => __('Template', 'bit-integrations'),
+
+    'Refresh Templates' => __('Refresh Templates', 'bit-integrations'),
+
+    'Leave Template empty to use the default template.' => __('Leave Template empty to use the default template.', 'bit-integrations'),
+
+    'Coupon' => __('Coupon', 'bit-integrations'),
+
+    'Refresh Coupons' => __('Refresh Coupons', 'bit-integrations'),
+
+    'The email shows this code in place of the {coupon_code} merge tag.' => __('The email shows this code in place of the {coupon_code} merge tag.', 'bit-integrations'),
+
+    'Cart Rebound Fields' => __('Cart Rebound Fields', 'bit-integrations'),
+
+    'Mark Cart as Recovered' => __('Mark Cart as Recovered', 'bit-integrations'),
+
+    'Send Recovery Email' => __('Send Recovery Email', 'bit-integrations'),
+
+    'Delete Cart' => __('Delete Cart', 'bit-integrations'),
+
+    'Delete Carts' => __('Delete Carts', 'bit-integrations'),
+
+    'Create Template' => __('Create Template', 'bit-integrations'),
+
+    'Update Template' => __('Update Template', 'bit-integrations'),
+
+    'Delete Template' => __('Delete Template', 'bit-integrations'),
+
+    'Set Default Template' => __('Set Default Template', 'bit-integrations'),
+
+    'Send Test Email' => __('Send Test Email', 'bit-integrations'),
+
+    'Unsubscribe Email' => __('Unsubscribe Email', 'bit-integrations'),
+
+    'Resubscribe Email' => __('Resubscribe Email', 'bit-integrations'),
+
+    'Cart ID' => __('Cart ID', 'bit-integrations'),
+
+    'Template ID' => __('Template ID', 'bit-integrations'),
+
+    'Template Name' => __('Template Name', 'bit-integrations'),
+
+    'Email Subject' => __('Email Subject', 'bit-integrations'),
+
+    'Email Body' => __('Email Body', 'bit-integrations'),
+
+    'From Name' => __('From Name', 'bit-integrations'),
+
+    'From Email' => __('From Email', 'bit-integrations'),
+
+    'Order ID' => __('Order ID', 'bit-integrations'),
+
+    'Cart IDs (comma-separated)' => __('Cart IDs (comma-separated)', 'bit-integrations'),
+
+    'Recipient Email' => __('Recipient Email', 'bit-integrations'),
+
+    'Pending Payment' => __('Pending Payment', 'bit-integrations'),
+
+    'Recovered' => __('Recovered', 'bit-integrations'),
+
+    'Abandoned schedules a recovery email when recovery emails are on and the cart has an email. A cart with an order gets no email.' => __('Abandoned schedules a recovery email when recovery emails are on and the cart has an email. A cart with an order gets no email.', 'bit-integrations'),
+
+    'The order must be paid. It must not be linked to a different cart.' => __('The order must be paid. It must not be linked to a different cart.', 'bit-integrations'),
+
+    'The cart must have an email, items and no order. Unsubscribed emails get no email.' => __('The cart must have an email, items and no order. Unsubscribed emails get no email.', 'bit-integrations'),
+
+    'Map a comma-separated list of cart IDs, for example 12,15,18.' => __('Map a comma-separated list of cart IDs, for example 12,15,18.', 'bit-integrations'),
+
+    'You can use merge tags such as {first_name}, {recovery_url} and {coupon_code}.' => __('You can use merge tags such as {first_name}, {recovery_url} and {coupon_code}.', 'bit-integrations'),
+
+    'Fields that you do not map keep their current value.' => __('Fields that you do not map keep their current value.', 'bit-integrations'),
+
+    'You cannot delete the default template.' => __('You cannot delete the default template.', 'bit-integrations'),
 
     'Please select a campaign to continue.' => __('Please select a campaign to continue.', 'bit-integrations'),
 
@@ -3905,8 +4191,6 @@ $bit_integrations_i18n_strings = array(
 
     'Reassign (Email)' => __('Reassign (Email)', 'bit-integrations'),
 
-    'Order ID' => __('Order ID', 'bit-integrations'),
-
     'Refund Amount' => __('Refund Amount', 'bit-integrations'),
 
     'Refund Reason' => __('Refund Reason', 'bit-integrations'),
@@ -3937,6 +4221,268 @@ $bit_integrations_i18n_strings = array(
 
     'Dokan Fields' => __('Dokan Fields', 'bit-integrations'),
 
+    'Email Status' => __('Email Status', 'bit-integrations'),
+
+    'Set the email subscription status' => __('Set the email subscription status', 'bit-integrations'),
+
+    'Owner' => __('Owner', 'bit-integrations'),
+
+    'Assign the contact to a user' => __('Assign the contact to a user', 'bit-integrations'),
+
+    'Add tags to the contact' => __('Add tags to the contact', 'bit-integrations'),
+
+    'Add the contact to lists' => __('Add the contact to lists', 'bit-integrations'),
+
+    'Set the ticket priority' => __('Set the ticket priority', 'bit-integrations'),
+
+    'Set the ticket status' => __('Set the ticket status', 'bit-integrations'),
+
+    'Agent' => __('Agent', 'bit-integrations'),
+
+    'Assign the ticket to an agent' => __('Assign the ticket to an agent', 'bit-integrations'),
+
+    'Mailbox' => __('Mailbox', 'bit-integrations'),
+
+    'Use this mailbox instead of the default one' => __('Use this mailbox instead of the default one', 'bit-integrations'),
+
+    'Reply As' => __('Reply As', 'bit-integrations'),
+
+    'Add the note as this agent' => __('Add the note as this agent', 'bit-integrations'),
+
+    'Send the reply as this agent' => __('Send the reply as this agent', 'bit-integrations'),
+
+    'Sales Agent' => __('Sales Agent', 'bit-integrations'),
+
+    'Assign the invoice to a sales agent' => __('Assign the invoice to a sales agent', 'bit-integrations'),
+
+    'Assigned User' => __('Assigned User', 'bit-integrations'),
+
+    'Assign the proposal to a user' => __('Assign the proposal to a user', 'bit-integrations'),
+
+    'Payment Mode' => __('Payment Mode', 'bit-integrations'),
+
+    'Set how the payment was made' => __('Set how the payment was made', 'bit-integrations'),
+
+    'Invoice Status' => __('Invoice Status', 'bit-integrations'),
+
+    'Save the invoice as Draft or Unpaid' => __('Save the invoice as Draft or Unpaid', 'bit-integrations'),
+
+    'Discount Type' => __('Discount Type', 'bit-integrations'),
+
+    'Apply a percent or fixed discount' => __('Apply a percent or fixed discount', 'bit-integrations'),
+
+    'Offline Payment Methods' => __('Offline Payment Methods', 'bit-integrations'),
+
+    'Payment methods shown on the invoice' => __('Payment methods shown on the invoice', 'bit-integrations'),
+
+    'To use the DoubleScale CRM integration, install and activate the DoubleScale CRM plugin on your site. Ticket actions need the Helpdesk module. Invoice and proposal actions need the Proposals & Invoices module.' => __('To use the DoubleScale CRM integration, install and activate the DoubleScale CRM plugin on your site. Ticket actions need the Helpdesk module. Invoice and proposal actions need the Proposals & Invoices module.', 'bit-integrations'),
+
+    'The tags are loaded.' => __('The tags are loaded.', 'bit-integrations'),
+
+    'The tags did not load. Try again.' => __('The tags did not load. Try again.', 'bit-integrations'),
+
+    'The lists are loaded.' => __('The lists are loaded.', 'bit-integrations'),
+
+    'The lists did not load. Try again.' => __('The lists did not load. Try again.', 'bit-integrations'),
+
+    'The users are loaded.' => __('The users are loaded.', 'bit-integrations'),
+
+    'The users did not load. Try again.' => __('The users did not load. Try again.', 'bit-integrations'),
+
+    'The mailboxes are loaded.' => __('The mailboxes are loaded.', 'bit-integrations'),
+
+    'The mailboxes did not load. Try again.' => __('The mailboxes did not load. Try again.', 'bit-integrations'),
+
+    'Select an owner to continue.' => __('Select an owner to continue.', 'bit-integrations'),
+
+    'Select a channel to continue.' => __('Select a channel to continue.', 'bit-integrations'),
+
+    'Select at least one tag to continue.' => __('Select at least one tag to continue.', 'bit-integrations'),
+
+    'Select at least one list to continue.' => __('Select at least one list to continue.', 'bit-integrations'),
+
+    'Select a list to continue.' => __('Select a list to continue.', 'bit-integrations'),
+
+    'Map an email or a phone number to continue.' => __('Map an email or a phone number to continue.', 'bit-integrations'),
+
+    'Map a title or product, or set a status, priority, agent or mailbox in Utilities.' => __('Map a title or product, or set a status, priority, agent or mailbox in Utilities.', 'bit-integrations'),
+
+    'Owner:' => __('Owner:', 'bit-integrations'),
+
+    'Refresh Users' => __('Refresh Users', 'bit-integrations'),
+
+    'Channel:' => __('Channel:', 'bit-integrations'),
+
+    'Lists:' => __('Lists:', 'bit-integrations'),
+
+    'DoubleScale CRM Fields' => __('DoubleScale CRM Fields', 'bit-integrations'),
+
+    'Create or Update Contact' => __('Create or Update Contact', 'bit-integrations'),
+
+    'Change Contact Owner' => __('Change Contact Owner', 'bit-integrations'),
+
+    'Subscribe Contact to Channel' => __('Subscribe Contact to Channel', 'bit-integrations'),
+
+    'Unsubscribe Contact from Channel' => __('Unsubscribe Contact from Channel', 'bit-integrations'),
+
+    'Add Tags to Contact' => __('Add Tags to Contact', 'bit-integrations'),
+
+    'Remove Tags from Contact' => __('Remove Tags from Contact', 'bit-integrations'),
+
+    'Create List' => __('Create List', 'bit-integrations'),
+
+    'Add Contact to Lists' => __('Add Contact to Lists', 'bit-integrations'),
+
+    'Remove Contact from Lists' => __('Remove Contact from Lists', 'bit-integrations'),
+
+    'Unsubscribe Contact from List' => __('Unsubscribe Contact from List', 'bit-integrations'),
+
+    'Resubscribe Contact to List' => __('Resubscribe Contact to List', 'bit-integrations'),
+
+    'Create Ticket' => __('Create Ticket', 'bit-integrations'),
+
+    'Update Ticket' => __('Update Ticket', 'bit-integrations'),
+
+    'Add Ticket Reply' => __('Add Ticket Reply', 'bit-integrations'),
+
+    'Add Ticket Note' => __('Add Ticket Note', 'bit-integrations'),
+
+    'Delete Ticket' => __('Delete Ticket', 'bit-integrations'),
+
+    'Change Invoice Status' => __('Change Invoice Status', 'bit-integrations'),
+
+    'Send Invoice' => __('Send Invoice', 'bit-integrations'),
+
+    'Record Invoice Payment' => __('Record Invoice Payment', 'bit-integrations'),
+
+    'Create Proposal' => __('Create Proposal', 'bit-integrations'),
+
+    'Update Proposal' => __('Update Proposal', 'bit-integrations'),
+
+    'Send Proposal' => __('Send Proposal', 'bit-integrations'),
+
+    'Accept Proposal' => __('Accept Proposal', 'bit-integrations'),
+
+    'Decline Proposal' => __('Decline Proposal', 'bit-integrations'),
+
+    'Convert Proposal to Invoice' => __('Convert Proposal to Invoice', 'bit-integrations'),
+
+    'Delete Proposal' => __('Delete Proposal', 'bit-integrations'),
+
+    'Contact ID or Email' => __('Contact ID or Email', 'bit-integrations'),
+
+    'WhatsApp Number' => __('WhatsApp Number', 'bit-integrations'),
+
+    'Address Line 1' => __('Address Line 1', 'bit-integrations'),
+
+    'Country (2-letter code)' => __('Country (2-letter code)', 'bit-integrations'),
+
+    'ZIP Code' => __('ZIP Code', 'bit-integrations'),
+
+    'Ticket ID' => __('Ticket ID', 'bit-integrations'),
+
+    'Invoice ID' => __('Invoice ID', 'bit-integrations'),
+
+    'Proposal ID' => __('Proposal ID', 'bit-integrations'),
+
+    'Item Description' => __('Item Description', 'bit-integrations'),
+
+    'Item Quantity' => __('Item Quantity', 'bit-integrations'),
+
+    'Item Rate' => __('Item Rate', 'bit-integrations'),
+
+    'Discount Value' => __('Discount Value', 'bit-integrations'),
+
+    'Adjustment' => __('Adjustment', 'bit-integrations'),
+
+    'Currency (3-letter code)' => __('Currency (3-letter code)', 'bit-integrations'),
+
+    'Invoice Number' => __('Invoice Number', 'bit-integrations'),
+
+    'Bill To' => __('Bill To', 'bit-integrations'),
+
+    'Ship To' => __('Ship To', 'bit-integrations'),
+
+    'Service Date (YYYY-MM-DD)' => __('Service Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Service Period End (YYYY-MM-DD)' => __('Service Period End (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Buyer Reference' => __('Buyer Reference', 'bit-integrations'),
+
+    'Proposal Number' => __('Proposal Number', 'bit-integrations'),
+
+    'Proposal Date (YYYY-MM-DD)' => __('Proposal Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'To Name' => __('To Name', 'bit-integrations'),
+
+    'Product' => __('Product', 'bit-integrations'),
+
+    'Reply' => __('Reply', 'bit-integrations'),
+
+    'Client Note' => __('Client Note', 'bit-integrations'),
+
+    'Terms' => __('Terms', 'bit-integrations'),
+
+    'Payment Date (YYYY-MM-DD)' => __('Payment Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Subject' => __('Subject', 'bit-integrations'),
+
+    'Open Till (YYYY-MM-DD)' => __('Open Till (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Decline Reason' => __('Decline Reason', 'bit-integrations'),
+
+    'SMS' => __('SMS', 'bit-integrations'),
+
+    'WhatsApp' => __('WhatsApp', 'bit-integrations'),
+
+    'Subscribed' => __('Subscribed', 'bit-integrations'),
+
+    'Unsubscribed' => __('Unsubscribed', 'bit-integrations'),
+
+    'Unverified' => __('Unverified', 'bit-integrations'),
+
+    'Bounced' => __('Bounced', 'bit-integrations'),
+
+    'Open' => __('Open', 'bit-integrations'),
+
+    'Resolved' => __('Resolved', 'bit-integrations'),
+
+    'Closed' => __('Closed', 'bit-integrations'),
+
+    'Urgent' => __('Urgent', 'bit-integrations'),
+
+    'No discount' => __('No discount', 'bit-integrations'),
+
+    'Percent (%)' => __('Percent (%)', 'bit-integrations'),
+
+    'Fixed amount' => __('Fixed amount', 'bit-integrations'),
+
+    'Cash' => __('Cash', 'bit-integrations'),
+
+    'Check' => __('Check', 'bit-integrations'),
+
+    'Credit Card' => __('Credit Card', 'bit-integrations'),
+
+    'Map an email or a phone number. DoubleScale CRM needs one of them.' => __('Map an email or a phone number. DoubleScale CRM needs one of them.', 'bit-integrations'),
+
+    'Empty fields keep their current values.' => __('Empty fields keep their current values.', 'bit-integrations'),
+
+    'DoubleScale CRM updates the contact that has this email or phone number. If no contact matches, it creates a new contact.' => __('DoubleScale CRM updates the contact that has this email or phone number. If no contact matches, it creates a new contact.', 'bit-integrations'),
+
+    'You cannot restore a deleted contact. A contact that has invoices or bookings is not deleted.' => __('You cannot restore a deleted contact. A contact that has invoices or bookings is not deleted.', 'bit-integrations'),
+
+    'Map a contact ID or email. A new email creates a new contact. Create a support mailbox in DoubleScale CRM first.' => __('Map a contact ID or email. A new email creates a new contact. Create a support mailbox in DoubleScale CRM first.', 'bit-integrations'),
+
+    'DoubleScale CRM emails the reply to the customer. Select Reply As if the ticket has no agent.' => __('DoubleScale CRM emails the reply to the customer. Select Reply As if the ticket has no agent.', 'bit-integrations'),
+
+    'The invoice has one line item. Quantity is 1 and rate is 0 when they are empty. Leave Invoice Number empty to number it automatically.' => __('The invoice has one line item. Quantity is 1 and rate is 0 when they are empty. Leave Invoice Number empty to number it automatically.', 'bit-integrations'),
+
+    'To set a paid status, use Record Invoice Payment.' => __('To set a paid status, use Record Invoice Payment.', 'bit-integrations'),
+
+    'Send the invoice first. The amount must not be more than the balance due.' => __('Send the invoice first. The amount must not be more than the balance due.', 'bit-integrations'),
+
+    'The proposal is saved as a draft with one line item. Quantity is 1 and rate is 0 when they are empty. Leave Proposal Number empty to number it automatically.' => __('The proposal is saved as a draft with one line item. Quantity is 1 and rate is 0 when they are empty. Leave Proposal Number empty to number it automatically.', 'bit-integrations'),
+
     'Please map all required fields to continue' => __('Please map all required fields to continue', 'bit-integrations'),
 
     'Please select account to continue' => __('Please select account to continue', 'bit-integrations'),
@@ -3950,8 +4496,6 @@ $bit_integrations_i18n_strings = array(
     'Remove tags from subscriber' => __('Remove tags from subscriber', 'bit-integrations'),
 
     'Select subscriber status' => __('Select subscriber status', 'bit-integrations'),
-
-    'Unsubscribed' => __('Unsubscribed', 'bit-integrations'),
 
     'Choose from the existing tags, or create and add new ones by typing them and pressing enter or comma (,)' => __('Choose from the existing tags, or create and add new ones by typing them and pressing enter or comma (,)', 'bit-integrations'),
 
@@ -4018,6 +4562,120 @@ $bit_integrations_i18n_strings = array(
     'File Input' => __('File Input', 'bit-integrations'),
 
     'Dropbox Folder' => __('Dropbox Folder', 'bit-integrations'),
+
+    'Skip Availability Check' => __('Skip Availability Check', 'bit-integrations'),
+
+    'Book the time even when the employee has no free slot' => __('Book the time even when the employee has no free slot', 'bit-integrations'),
+
+    'Send Notifications' => __('Send Notifications', 'bit-integrations'),
+
+    'Send the Easy Appointments emails for this appointment' => __('Send the Easy Appointments emails for this appointment', 'bit-integrations'),
+
+    'To use this integration, install and activate the Easy Appointments plugin on your site.' => __('To use this integration, install and activate the Easy Appointments plugin on your site.', 'bit-integrations'),
+
+    'The locations are loaded.' => __('The locations are loaded.', 'bit-integrations'),
+
+    'The locations did not load. Try again.' => __('The locations did not load. Try again.', 'bit-integrations'),
+
+    'The services are loaded.' => __('The services are loaded.', 'bit-integrations'),
+
+    'The services did not load. Try again.' => __('The services did not load. Try again.', 'bit-integrations'),
+
+    'The employees are loaded.' => __('The employees are loaded.', 'bit-integrations'),
+
+    'The employees did not load. Try again.' => __('The employees did not load. Try again.', 'bit-integrations'),
+
+    'The statuses are loaded.' => __('The statuses are loaded.', 'bit-integrations'),
+
+    'The statuses did not load. Try again.' => __('The statuses did not load. Try again.', 'bit-integrations'),
+
+    'The custom fields are loaded.' => __('The custom fields are loaded.', 'bit-integrations'),
+
+    'The custom fields did not load. Try again.' => __('The custom fields did not load. Try again.', 'bit-integrations'),
+
+    'Select a location to continue.' => __('Select a location to continue.', 'bit-integrations'),
+
+    'Select a service to continue.' => __('Select a service to continue.', 'bit-integrations'),
+
+    'Select an employee to continue.' => __('Select an employee to continue.', 'bit-integrations'),
+
+    'Select one or more days to continue.' => __('Select one or more days to continue.', 'bit-integrations'),
+
+    'Refresh Locations' => __('Refresh Locations', 'bit-integrations'),
+
+    'Employee' => __('Employee', 'bit-integrations'),
+
+    'Refresh Employees' => __('Refresh Employees', 'bit-integrations'),
+
+    'Leave Status empty to use the default status from the Easy Appointments settings.' => __('Leave Status empty to use the default status from the Easy Appointments settings.', 'bit-integrations'),
+
+    'Leave Status empty to keep the current status.' => __('Leave Status empty to keep the current status.', 'bit-integrations'),
+
+    'Days of Week' => __('Days of Week', 'bit-integrations'),
+
+    'Repeat' => __('Repeat', 'bit-integrations'),
+
+    'Is Working' => __('Is Working', 'bit-integrations'),
+
+    'Easy Appointments Fields' => __('Easy Appointments Fields', 'bit-integrations'),
+
+    'Update Employee' => __('Update Employee', 'bit-integrations'),
+
+    'Create Connection' => __('Create Connection', 'bit-integrations'),
+
+    'Update Connection' => __('Update Connection', 'bit-integrations'),
+
+    'Delete Connection' => __('Delete Connection', 'bit-integrations'),
+
+    'Connection ID' => __('Connection ID', 'bit-integrations'),
+
+    'Start Time (HH:MM)' => __('Start Time (HH:MM)', 'bit-integrations'),
+
+    'Customer Name' => __('Customer Name', 'bit-integrations'),
+
+    'Date of Birth (YYYY-MM-DD)' => __('Date of Birth (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Duration (minutes)' => __('Duration (minutes)', 'bit-integrations'),
+
+    'Slot Step (minutes)' => __('Slot Step (minutes)', 'bit-integrations'),
+
+    'Block Before (minutes)' => __('Block Before (minutes)', 'bit-integrations'),
+
+    'Block After (minutes)' => __('Block After (minutes)', 'bit-integrations'),
+
+    'Daily Limit' => __('Daily Limit', 'bit-integrations'),
+
+    'Advance Booking Days' => __('Advance Booking Days', 'bit-integrations'),
+
+    'Color (hex, for example #0693E3)' => __('Color (hex, for example #0693E3)', 'bit-integrations'),
+
+    'Coordinates (latitude,longitude)' => __('Coordinates (latitude,longitude)', 'bit-integrations'),
+
+    'End Time (HH:MM)' => __('End Time (HH:MM)', 'bit-integrations'),
+
+    'Start Date (YYYY-MM-DD)' => __('Start Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'End Date (YYYY-MM-DD)' => __('End Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Number of Slots' => __('Number of Slots', 'bit-integrations'),
+
+    'Weekly' => __('Weekly', 'bit-integrations'),
+
+    'Every Second Week' => __('Every Second Week', 'bit-integrations'),
+
+    'Tomorrow Only' => __('Tomorrow Only', 'bit-integrations'),
+
+    'The action checks the employee working hours and free slots, as the booking form does. Easy Appointments actions do not start Easy Appointments triggers.' => __('The action checks the employee working hours and free slots, as the booking form does. Easy Appointments actions do not start Easy Appointments triggers.', 'bit-integrations'),
+
+    'Easy Appointments actions do not start Easy Appointments triggers.' => __('Easy Appointments actions do not start Easy Appointments triggers.', 'bit-integrations'),
+
+    'Fields that you do not map and options that you do not select keep their current value.' => __('Fields that you do not map and options that you do not select keep their current value.', 'bit-integrations'),
+
+    'Easy Appointments links new appointments to the customer with the same email.' => __('Easy Appointments links new appointments to the customer with the same email.', 'bit-integrations'),
+
+    'A connection sets the working hours of an employee for a service at a location. Select No in Is Working to block these hours, for example for a break. The default is Weekly and Yes.' => __('A connection sets the working hours of an employee for a service at a location. Select No in Is Working to block these hours, for example for a break. The default is Weekly and Yes.', 'bit-integrations'),
+
+    'Fields that you do not map and options that you do not select keep their current value. Select No in Is Working to block these hours, for example for a break.' => __('Fields that you do not map and options that you do not select keep their current value. Select No in Is Working to block these hours, for example for a break.', 'bit-integrations'),
 
     'AbortError: Fetch request aborted' => __('AbortError: Fetch request aborted', 'bit-integrations'),
 
@@ -4096,8 +4754,6 @@ $bit_integrations_i18n_strings = array(
 
     'Loading Lists...' => __('Loading Lists...', 'bit-integrations'),
 
-    'Lists:' => __('Lists:', 'bit-integrations'),
-
     'Fetch All Recipients' => __('Fetch All Recipients', 'bit-integrations'),
 
     'Elastic Email Fields' => __('Elastic Email Fields', 'bit-integrations'),
@@ -4158,13 +4814,7 @@ $bit_integrations_i18n_strings = array(
 
     'ElementsKit Fields' => __('ElementsKit Fields', 'bit-integrations'),
 
-    'Create Template' => __('Create Template', 'bit-integrations'),
-
-    'Update Template' => __('Update Template', 'bit-integrations'),
-
     'Update Template Activation' => __('Update Template Activation', 'bit-integrations'),
-
-    'Delete Template' => __('Delete Template', 'bit-integrations'),
 
     'Delete Widget' => __('Delete Widget', 'bit-integrations'),
 
@@ -4175,8 +4825,6 @@ $bit_integrations_i18n_strings = array(
     'Delete Dynamic Content' => __('Delete Dynamic Content', 'bit-integrations'),
 
     'Singular Post IDs' => __('Singular Post IDs', 'bit-integrations'),
-
-    'Template ID' => __('Template ID', 'bit-integrations'),
 
     'Widget ID' => __('Widget ID', 'bit-integrations'),
 
@@ -4257,8 +4905,6 @@ $bit_integrations_i18n_strings = array(
     'Member Number' => __('Member Number', 'bit-integrations'),
 
     'Date of Birth' => __('Date of Birth', 'bit-integrations'),
-
-    'ZIP Code' => __('ZIP Code', 'bit-integrations'),
 
     'Region' => __('Region', 'bit-integrations'),
 
@@ -4684,8 +5330,6 @@ $bit_integrations_i18n_strings = array(
     'Delete Order' => __('Delete Order', 'bit-integrations'),
 
     'Update Order Status' => __('Update Order Status', 'bit-integrations'),
-
-    'Update Payment Status' => __('Update Payment Status', 'bit-integrations'),
 
     'Update Shipping Status' => __('Update Shipping Status', 'bit-integrations'),
 
@@ -5211,8 +5855,6 @@ $bit_integrations_i18n_strings = array(
 
     'Relationship ID' => __('Relationship ID', 'bit-integrations'),
 
-    'Subject' => __('Subject', 'bit-integrations'),
-
     'Note ID' => __('Note ID', 'bit-integrations'),
 
     'Duration' => __('Duration', 'bit-integrations'),
@@ -5227,13 +5869,9 @@ $bit_integrations_i18n_strings = array(
 
     'Applied Action Plan ID' => __('Applied Action Plan ID', 'bit-integrations'),
 
-    'Template Name' => __('Template Name', 'bit-integrations'),
-
     'Email Template ID' => __('Email Template ID', 'bit-integrations'),
 
     'Text Message Template ID' => __('Text Message Template ID', 'bit-integrations'),
-
-    'Recipient Email' => __('Recipient Email', 'bit-integrations'),
 
     'Clicked URL' => __('Clicked URL', 'bit-integrations'),
 
@@ -5333,17 +5971,11 @@ $bit_integrations_i18n_strings = array(
 
     'Bad Number' => __('Bad Number', 'bit-integrations'),
 
-    'Date' => __('Date', 'bit-integrations'),
-
     'Number' => __('Number', 'bit-integrations'),
 
     'Dropdown' => __('Dropdown', 'bit-integrations'),
 
-    'Open' => __('Open', 'bit-integrations'),
-
     'Click' => __('Click', 'bit-integrations'),
-
-    'Bounced' => __('Bounced', 'bit-integrations'),
 
     'Soft Bounce' => __('Soft Bounce', 'bit-integrations'),
 
@@ -5385,8 +6017,6 @@ $bit_integrations_i18n_strings = array(
 
     'First to claim' => __('First to claim', 'bit-integrations'),
 
-    'Agent' => __('Agent', 'bit-integrations'),
-
     'Lender' => __('Lender', 'bit-integrations'),
 
     'Call' => __('Call', 'bit-integrations'),
@@ -5404,8 +6034,6 @@ $bit_integrations_i18n_strings = array(
     'Thank You' => __('Thank You', 'bit-integrations'),
 
     'Stage' => __('Stage', 'bit-integrations'),
-
-    'Assigned User' => __('Assigned User', 'bit-integrations'),
 
     'Assigned Lender' => __('Assigned Lender', 'bit-integrations'),
 
@@ -5673,12 +6301,6 @@ $bit_integrations_i18n_strings = array(
 
     'Meta Key...' => __('Meta Key...', 'bit-integrations'),
 
-    'Resolved' => __('Resolved', 'bit-integrations'),
-
-    'Closed' => __('Closed', 'bit-integrations'),
-
-    'Urgent' => __('Urgent', 'bit-integrations'),
-
     'Add Ticket Status' => __('Add Ticket Status', 'bit-integrations'),
 
     'Position' => __('Position', 'bit-integrations'),
@@ -5716,8 +6338,6 @@ $bit_integrations_i18n_strings = array(
     'Select ticket group' => __('Select ticket group', 'bit-integrations'),
 
     'Refresh Ticket Field & Groups' => __('Refresh Ticket Field & Groups', 'bit-integrations'),
-
-    'Product' => __('Product', 'bit-integrations'),
 
     'Add Product in Ticket' => __('Add Product in Ticket', 'bit-integrations'),
 
@@ -6182,8 +6802,6 @@ $bit_integrations_i18n_strings = array(
 
     'Confirmed' => __('Confirmed', 'bit-integrations'),
 
-    'Weekly' => __('Weekly', 'bit-integrations'),
-
     'Monthly' => __('Monthly', 'bit-integrations'),
 
     'Spam' => __('Spam', 'bit-integrations'),
@@ -6476,8 +7094,6 @@ $bit_integrations_i18n_strings = array(
 
     'industry fetching failed' => __('industry fetching failed', 'bit-integrations'),
 
-    'Create Ticket' => __('Create Ticket', 'bit-integrations'),
-
     'Select Pipeline' => __('Select Pipeline', 'bit-integrations'),
 
     'Select Stage' => __('Select Stage', 'bit-integrations'),
@@ -6625,8 +7241,6 @@ $bit_integrations_i18n_strings = array(
     'Create Lookup' => __('Create Lookup', 'bit-integrations'),
 
     'Create Datasource' => __('Create Datasource', 'bit-integrations'),
-
-    'Create or Update Contact' => __('Create or Update Contact', 'bit-integrations'),
 
     'Create Contact Event' => __('Create Contact Event', 'bit-integrations'),
 
@@ -7143,8 +7757,6 @@ $bit_integrations_i18n_strings = array(
 
     'Refresh Agents' => __('Refresh Agents', 'bit-integrations'),
 
-    'Refresh Locations' => __('Refresh Locations', 'bit-integrations'),
-
     'Assign Services:' => __('Assign Services:', 'bit-integrations'),
 
     'Bundle:' => __('Bundle:', 'bit-integrations'),
@@ -7169,15 +7781,9 @@ $bit_integrations_i18n_strings = array(
 
     'Start Date (Y-m-d)' => __('Start Date (Y-m-d)', 'bit-integrations'),
 
-    'Start Time (HH:MM)' => __('Start Time (HH:MM)', 'bit-integrations'),
-
-    'End Time (HH:MM)' => __('End Time (HH:MM)', 'bit-integrations'),
-
     'Customer First Name' => __('Customer First Name', 'bit-integrations'),
 
     'Customer Last Name' => __('Customer Last Name', 'bit-integrations'),
-
-    'Customer Phone' => __('Customer Phone', 'bit-integrations'),
 
     'Customer Notes' => __('Customer Notes', 'bit-integrations'),
 
@@ -7192,8 +7798,6 @@ $bit_integrations_i18n_strings = array(
     'Buffer After (minutes)' => __('Buffer After (minutes)', 'bit-integrations'),
 
     'Bio' => __('Bio', 'bit-integrations'),
-
-    'Discount Value' => __('Discount Value', 'bit-integrations'),
 
     'Coupon Name' => __('Coupon Name', 'bit-integrations'),
 
@@ -7831,8 +8435,6 @@ $bit_integrations_i18n_strings = array(
 
     'Select subscription type' => __('Select subscription type', 'bit-integrations'),
 
-    'Subscribed' => __('Subscribed', 'bit-integrations'),
-
     'MailBluster Fields' => __('MailBluster Fields', 'bit-integrations'),
 
     'Update Mail Chimp' => __('Update Mail Chimp', 'bit-integrations'),
@@ -7954,6 +8556,268 @@ $bit_integrations_i18n_strings = array(
 
     'This action requires a MailerLite New account. It isn’t supported with Classic accounts.' => __('This action requires a MailerLite New account. It isn’t supported with Classic accounts.', 'bit-integrations'),
 
+    'Please fill the required options and fields' => __('Please fill the required options and fields', 'bit-integrations'),
+
+    'Please select an action and fill the required options and fields' => __('Please select an action and fill the required options and fields', 'bit-integrations'),
+
+    'Steps to get your Maileroo Account API key:' => __('Steps to get your Maileroo Account API key:', 'bit-integrations'),
+
+    'Open the' => __('Open the', 'bit-integrations'),
+
+    'Maileroo dashboard' => __('Maileroo dashboard', 'bit-integrations'),
+
+    'Create an <b>Account API key</b>. Give the key the scopes of the actions that you use.' => __('Create an <b>Account API key</b>. Give the key the scopes of the actions that you use.', 'bit-integrations'),
+
+    'Copy the key and paste it into the <b>Bearer Token</b> field, then click <b>Authorize</b>.' => __('Copy the key and paste it into the <b>Bearer Token</b> field, then click <b>Authorize</b>.', 'bit-integrations'),
+
+    'A domain sending key does not work here. Email actions get the sending key of the selected domain.' => __('A domain sending key does not work here. Email actions get the sending key of the selected domain.', 'bit-integrations'),
+
+    'Options refreshed' => __('Options refreshed', 'bit-integrations'),
+
+    'Refresh failed. Please try again' => __('Refresh failed. Please try again', 'bit-integrations'),
+
+    'Custom Keys' => __('Custom Keys', 'bit-integrations'),
+
+    'Delete field' => __('Delete field', 'bit-integrations'),
+
+    'Maileroo Fields' => __('Maileroo Fields', 'bit-integrations'),
+
+    'Send Email' => __('Send Email', 'bit-integrations'),
+
+    'Send Templated Email' => __('Send Templated Email', 'bit-integrations'),
+
+    'Delete Scheduled Email' => __('Delete Scheduled Email', 'bit-integrations'),
+
+    'Resend Email' => __('Resend Email', 'bit-integrations'),
+
+    'Add Domain' => __('Add Domain', 'bit-integrations'),
+
+    'Update Domain Settings' => __('Update Domain Settings', 'bit-integrations'),
+
+    'Scan DNS Records' => __('Scan DNS Records', 'bit-integrations'),
+
+    'Delete Domain' => __('Delete Domain', 'bit-integrations'),
+
+    'Rename Sending Key' => __('Rename Sending Key', 'bit-integrations'),
+
+    'Delete Sending Key' => __('Delete Sending Key', 'bit-integrations'),
+
+    'Delete SMTP Account' => __('Delete SMTP Account', 'bit-integrations'),
+
+    'Create Inbound Route' => __('Create Inbound Route', 'bit-integrations'),
+
+    'Update Inbound Route' => __('Update Inbound Route', 'bit-integrations'),
+
+    'Delete Inbound Route' => __('Delete Inbound Route', 'bit-integrations'),
+
+    'Add Suppression' => __('Add Suppression', 'bit-integrations'),
+
+    'Delete Suppression' => __('Delete Suppression', 'bit-integrations'),
+
+    'Rename Template' => __('Rename Template', 'bit-integrations'),
+
+    'Update Application' => __('Update Application', 'bit-integrations'),
+
+    'Delete Application' => __('Delete Application', 'bit-integrations'),
+
+    'Create Webhook' => __('Create Webhook', 'bit-integrations'),
+
+    'Update Webhook' => __('Update Webhook', 'bit-integrations'),
+
+    'Delete Webhook' => __('Delete Webhook', 'bit-integrations'),
+
+    'Enable' => __('Enable', 'bit-integrations'),
+
+    'Disable' => __('Disable', 'bit-integrations'),
+
+    'Custom domain' => __('Custom domain', 'bit-integrations'),
+
+    'Free sub-domain' => __('Free sub-domain', 'bit-integrations'),
+
+    'Catch all' => __('Catch all', 'bit-integrations'),
+
+    'Match recipient' => __('Match recipient', 'bit-integrations'),
+
+    'Match header' => __('Match header', 'bit-integrations'),
+
+    'Custom expression' => __('Custom expression', 'bit-integrations'),
+
+    'Clicked' => __('Clicked', 'bit-integrations'),
+
+    'Deferred' => __('Deferred', 'bit-integrations'),
+
+    'To (comma separated)' => __('To (comma separated)', 'bit-integrations'),
+
+    'CC (comma separated)' => __('CC (comma separated)', 'bit-integrations'),
+
+    'BCC (comma separated)' => __('BCC (comma separated)', 'bit-integrations'),
+
+    'Reply To (comma separated)' => __('Reply To (comma separated)', 'bit-integrations'),
+
+    'Attachments (URLs or uploads paths, comma separated)' => __('Attachments (URLs or uploads paths, comma separated)', 'bit-integrations'),
+
+    'Inline Images (URLs or uploads paths, comma separated)' => __('Inline Images (URLs or uploads paths, comma separated)', 'bit-integrations'),
+
+    'Schedule At (up to 21 days ahead)' => __('Schedule At (up to 21 days ahead)', 'bit-integrations'),
+
+    'Reference ID (24 hex characters)' => __('Reference ID (24 hex characters)', 'bit-integrations'),
+
+    'Forward To (emails or URLs, comma separated)' => __('Forward To (emails or URLs, comma separated)', 'bit-integrations'),
+
+    'Priority (1 to 100)' => __('Priority (1 to 100)', 'bit-integrations'),
+
+    'Recipient' => __('Recipient', 'bit-integrations'),
+
+    'Header Name' => __('Header Name', 'bit-integrations'),
+
+    'Header Content' => __('Header Content', 'bit-integrations'),
+
+    'Custom Expression' => __('Custom Expression', 'bit-integrations'),
+
+    'Domain ID or Name' => __('Domain ID or Name', 'bit-integrations'),
+
+    'Sending Key ID or Identifier' => __('Sending Key ID or Identifier', 'bit-integrations'),
+
+    'Inbound Route ID or Description' => __('Inbound Route ID or Description', 'bit-integrations'),
+
+    'Template ID or Name' => __('Template ID or Name', 'bit-integrations'),
+
+    'Application ID or Name' => __('Application ID or Name', 'bit-integrations'),
+
+    'Webhook ID or Callback URL' => __('Webhook ID or Callback URL', 'bit-integrations'),
+
+    'Plain Text Body' => __('Plain Text Body', 'bit-integrations'),
+
+    'Reference ID' => __('Reference ID', 'bit-integrations'),
+
+    'Message ID' => __('Message ID', 'bit-integrations'),
+
+    'Sub-domain' => __('Sub-domain', 'bit-integrations'),
+
+    'Return Path' => __('Return Path', 'bit-integrations'),
+
+    'New Name' => __('New Name', 'bit-integrations'),
+
+    'SMTP Account ID or Email' => __('SMTP Account ID or Email', 'bit-integrations'),
+
+    'Suppressed Email or Suppression ID' => __('Suppressed Email or Suppression ID', 'bit-integrations'),
+
+    'Application Name' => __('Application Name', 'bit-integrations'),
+
+    'IP Allowlist (comma separated)' => __('IP Allowlist (comma separated)', 'bit-integrations'),
+
+    'Allowed From Local Parts (comma separated)' => __('Allowed From Local Parts (comma separated)', 'bit-integrations'),
+
+    'Allowed Recipient Domains (comma separated)' => __('Allowed Recipient Domains (comma separated)', 'bit-integrations'),
+
+    'Callback URL' => __('Callback URL', 'bit-integrations'),
+
+    'Custom Header' => __('Custom Header', 'bit-integrations'),
+
+    'Variable Name' => __('Variable Name', 'bit-integrations'),
+
+    'Template Variable' => __('Template Variable', 'bit-integrations'),
+
+    'Domain' => __('Domain', 'bit-integrations'),
+
+    'Match Type' => __('Match Type', 'bit-integrations'),
+
+    'Domains' => __('Domains', 'bit-integrations'),
+
+    'Event Types' => __('Event Types', 'bit-integrations'),
+
+    'Domain Type' => __('Domain Type', 'bit-integrations'),
+
+    'Authorized Domains' => __('Authorized Domains', 'bit-integrations'),
+
+    'Outbound IPs' => __('Outbound IPs', 'bit-integrations'),
+
+    'Use an address on the selected domain as the From Email, and map the sender name to From Name. Separate many recipients with commas. To add a recipient name, map a form value such as <b>Jane &lt;jane@example.com&gt;</b>.' => __('Use an address on the selected domain as the From Email, and map the sender name to From Name. Separate many recipients with commas. To add a recipient name, map a form value such as <b>Jane &lt;jane@example.com&gt;</b>.', 'bit-integrations'),
+
+    'Leave Schedule At empty to send now. Enter an RFC 3339 time, such as 2026-11-01T09:00:00Z, or plain text, such as in 2 hours.' => __('Leave Schedule At empty to send now. Enter an RFC 3339 time, such as 2026-11-01T09:00:00Z, or plain text, such as in 2 hours.', 'bit-integrations'),
+
+    'Map the domain ID or the domain name, for example example.com.' => __('Map the domain ID or the domain name, for example example.com.', 'bit-integrations'),
+
+    'Map the template ID or the template name. The Templates page of the Maileroo dashboard shows both.' => __('Map the template ID or the template name. The Templates page of the Maileroo dashboard shows both.', 'bit-integrations'),
+
+    '<b>Use values that you control here.</b> If you map a public form field, a visitor can change where Maileroo sends your data.' => __('<b>Use values that you control here.</b> If you map a public form field, a visitor can change where Maileroo sends your data.', 'bit-integrations'),
+
+    'Map the sending key ID, or the Identifier that the Sending Keys page of the domain shows.' => __('Map the sending key ID, or the Identifier that the Sending Keys page of the domain shows.', 'bit-integrations'),
+
+    'Map the inbound route ID, or the description that the Inbound Routing page of the domain shows.' => __('Map the inbound route ID, or the description that the Inbound Routing page of the domain shows.', 'bit-integrations'),
+
+    'Map the application ID, or the name of the application.' => __('Map the application ID, or the name of the application.', 'bit-integrations'),
+
+    'Map the webhook ID, or the callback URL of the webhook.' => __('Map the webhook ID, or the callback URL of the webhook.', 'bit-integrations'),
+
+    'Map an HTML Body, a Plain Text Body or both. To add a tag or an email header, select <b>Tag</b> or <b>Custom Header</b> and type its name.' => __('Map an HTML Body, a Plain Text Body or both. To add a tag or an email header, select <b>Tag</b> or <b>Custom Header</b> and type its name.', 'bit-integrations'),
+
+    'To show an inline image, add <b>&lt;img src=&quot;cid:logo.png&quot;&gt;</b> to the HTML Body. Use the file name of the image.' => __('To show an inline image, add <b>&lt;img src=&quot;cid:logo.png&quot;&gt;</b> to the HTML Body. Use the file name of the image.', 'bit-integrations'),
+
+    'To fill a template variable, select <b>Template Variable</b> and type its name, for example <b>name</b> or <b>order.id</b>.' => __('To fill a template variable, select <b>Template Variable</b> and type its name, for example <b>name</b> or <b>order.id</b>.', 'bit-integrations'),
+
+    'To show an inline image, add <b>&lt;img src=&quot;cid:logo.png&quot;&gt;</b> to the template. Use the file name of the image.' => __('To show an inline image, add <b>&lt;img src=&quot;cid:logo.png&quot;&gt;</b> to the template. Use the file name of the image.', 'bit-integrations'),
+
+    'Map the reference ID that Maileroo returned when it scheduled the email.' => __('Map the reference ID that Maileroo returned when it scheduled the email.', 'bit-integrations'),
+
+    'Map the message ID from a Maileroo email log or webhook event.' => __('Map the message ID from a Maileroo email log or webhook event.', 'bit-integrations'),
+
+    'A free sub-domain has 12 characters or less. Use only lowercase letters and numbers.' => __('A free sub-domain has 12 characters or less. Use only lowercase letters and numbers.', 'bit-integrations'),
+
+    'Custom Hostname Tracking needs a paid Maileroo plan.' => __('Custom Hostname Tracking needs a paid Maileroo plan.', 'bit-integrations'),
+
+    'Maileroo scans only custom domains. A free sub-domain from Maileroo needs no scan.' => __('Maileroo scans only custom domains. A free sub-domain from Maileroo needs no scan.', 'bit-integrations'),
+
+    '<b>Deletes the domain and its sending keys from Maileroo.</b> It cannot be undone.' => __('<b>Deletes the domain and its sending keys from Maileroo.</b> It cannot be undone.', 'bit-integrations'),
+
+    '<b>Email actions use the first sending key of the domain.</b> If you delete the last key, email actions stop until you create a new key.' => __('<b>Email actions use the first sending key of the domain.</b> If you delete the last key, email actions stop until you create a new key.', 'bit-integrations'),
+
+    'Map the SMTP account ID, or the email address that the SMTP Accounts page of the domain shows.' => __('Map the SMTP account ID, or the email address that the SMTP Accounts page of the domain shows.', 'bit-integrations'),
+
+    'Priority 1 runs first and 100 runs last. Forward To accepts email addresses and callback URLs.' => __('Priority 1 runs first and 100 runs last. Forward To accepts email addresses and callback URLs.', 'bit-integrations'),
+
+    'Map only the values to change. Maileroo keeps the current values of the fields that you do not map.' => __('Map only the values to change. Maileroo keeps the current values of the fields that you do not map.', 'bit-integrations'),
+
+    'Map only the values to change. Maileroo keeps the current values of the fields that you do not map or select.' => __('Map only the values to change. Maileroo keeps the current values of the fields that you do not map or select.', 'bit-integrations'),
+
+    'Leave Domains empty to get events from all domains. Leave Event Types empty to get all events. The Webhooks page of the Maileroo dashboard shows the shared secret.' => __('Leave Domains empty to get events from all domains. Leave Event Types empty to get all events. The Webhooks page of the Maileroo dashboard shows the shared secret.', 'bit-integrations'),
+
+    'Select domains, event types or both. The selection replaces the current values.' => __('Select domains, event types or both. The selection replaces the current values.', 'bit-integrations'),
+
+    'Open and Click Tracking' => __('Open and Click Tracking', 'bit-integrations'),
+
+    'Turn tracking on or off for this email. Leave it empty to use the domain setting' => __('Turn tracking on or off for this email. Leave it empty to use the domain setting', 'bit-integrations'),
+
+    'Use Regular Expression' => __('Use Regular Expression', 'bit-integrations'),
+
+    'Read the match value as a regular expression' => __('Read the match value as a regular expression', 'bit-integrations'),
+
+    'Require DMARC Alignment' => __('Require DMARC Alignment', 'bit-integrations'),
+
+    'Accept only emails that pass DMARC alignment' => __('Accept only emails that pass DMARC alignment', 'bit-integrations'),
+
+    'Require SPF Pass' => __('Require SPF Pass', 'bit-integrations'),
+
+    'Accept only emails that pass SPF' => __('Accept only emails that pass SPF', 'bit-integrations'),
+
+    'Require DKIM Pass' => __('Require DKIM Pass', 'bit-integrations'),
+
+    'Accept only emails that pass DKIM' => __('Accept only emails that pass DKIM', 'bit-integrations'),
+
+    'Skip Spam Check' => __('Skip Spam Check', 'bit-integrations'),
+
+    'Do not check the emails for spam' => __('Do not check the emails for spam', 'bit-integrations'),
+
+    'Stop After Match' => __('Stop After Match', 'bit-integrations'),
+
+    'Do not run lower priority routes after this route matches' => __('Do not run lower priority routes after this route matches', 'bit-integrations'),
+
+    'Turn open and click tracking on or off for the domain' => __('Turn open and click tracking on or off for the domain', 'bit-integrations'),
+
+    'Custom Hostname Tracking' => __('Custom Hostname Tracking', 'bit-integrations'),
+
+    'Turn custom hostname tracking on or off for the domain' => __('Turn custom hostname tracking on or off for the domain', 'bit-integrations'),
+
     'To use MailerPress integration, make sure the MailerPress plugin is installed and active on your site.' => __('To use MailerPress integration, make sure the MailerPress plugin is installed and active on your site.', 'bit-integrations'),
 
     'MailerPress list fetch failed. Please try again' => __('MailerPress list fetch failed. Please try again', 'bit-integrations'),
@@ -7965,14 +8829,6 @@ $bit_integrations_i18n_strings = array(
     'Refresh MailerPress Tags' => __('Refresh MailerPress Tags', 'bit-integrations'),
 
     'MailerPress Fields' => __('MailerPress Fields', 'bit-integrations'),
-
-    'Add Tags to Contact' => __('Add Tags to Contact', 'bit-integrations'),
-
-    'Remove Tags from Contact' => __('Remove Tags from Contact', 'bit-integrations'),
-
-    'Add Contact to Lists' => __('Add Contact to Lists', 'bit-integrations'),
-
-    'Remove Contact from Lists' => __('Remove Contact from Lists', 'bit-integrations'),
 
     'Update Mailify' => __('Update Mailify', 'bit-integrations'),
 
@@ -8272,8 +9128,6 @@ $bit_integrations_i18n_strings = array(
 
     'Expiration Date' => __('Expiration Date', 'bit-integrations'),
 
-    'Complete' => __('Complete', 'bit-integrations'),
-
     'Add status of Membership' => __('Add status of Membership', 'bit-integrations'),
 
     'Select Gateway' => __('Select Gateway', 'bit-integrations'),
@@ -8311,10 +9165,6 @@ $bit_integrations_i18n_strings = array(
     'Paste the <b>Application (client) ID</b> into Client ID and the secret value into Client Secret, then click <b>Authorize</b>.' => __('Paste the <b>Application (client) ID</b> into Client ID and the secret value into Client Secret, then click <b>Authorize</b>.', 'bit-integrations'),
 
     'Workbooks must be in your own OneDrive for work or school (SharePoint libraries are not listed).' => __('Workbooks must be in your own OneDrive for work or school (SharePoint libraries are not listed).', 'bit-integrations'),
-
-    'Refresh failed. Please try again' => __('Refresh failed. Please try again', 'bit-integrations'),
-
-    'Options refreshed' => __('Options refreshed', 'bit-integrations'),
 
     /* translators: %s: placeholder */
     'Column %s' => __('Column %s', 'bit-integrations'),
@@ -8599,6 +9449,214 @@ $bit_integrations_i18n_strings = array(
 
     'Product ID' => __('Product ID', 'bit-integrations'),
 
+    'Do Not Send Emails' => __('Do Not Send Emails', 'bit-integrations'),
+
+    'Do not send the MotoPress Appointment Booking emails for this booking' => __('Do not send the MotoPress Appointment Booking emails for this booking', 'bit-integrations'),
+
+    'To use this integration, install and activate the MotoPress Appointment Booking plugin on your site.' => __('To use this integration, install and activate the MotoPress Appointment Booking plugin on your site.', 'bit-integrations'),
+
+    'The payment gateways are loaded.' => __('The payment gateways are loaded.', 'bit-integrations'),
+
+    'The payment gateways did not load. Try again.' => __('The payment gateways did not load. Try again.', 'bit-integrations'),
+
+    'The currencies are loaded.' => __('The currencies are loaded.', 'bit-integrations'),
+
+    'The currencies did not load. Try again.' => __('The currencies did not load. Try again.', 'bit-integrations'),
+
+    'Map an email or a phone to continue.' => __('Map an email or a phone to continue.', 'bit-integrations'),
+
+    'Map at least one field to change to continue.' => __('Map at least one field to change to continue.', 'bit-integrations'),
+
+    'Refresh Payment Gateways' => __('Refresh Payment Gateways', 'bit-integrations'),
+
+    'MotoPress Appointment Booking Fields' => __('MotoPress Appointment Booking Fields', 'bit-integrations'),
+
+    'Change Booking Status' => __('Change Booking Status', 'bit-integrations'),
+
+    'Add Booking Log Entry' => __('Add Booking Log Entry', 'bit-integrations'),
+
+    'Resend Booking Confirmation' => __('Resend Booking Confirmation', 'bit-integrations'),
+
+    'Move Booking to Trash' => __('Move Booking to Trash', 'bit-integrations'),
+
+    'Restore Booking' => __('Restore Booking', 'bit-integrations'),
+
+    'Create Payment' => __('Create Payment', 'bit-integrations'),
+
+    'Change Payment Status' => __('Change Payment Status', 'bit-integrations'),
+
+    'Create Customer Account' => __('Create Customer Account', 'bit-integrations'),
+
+    'Start Time (HH:MM, 24-hour)' => __('Start Time (HH:MM, 24-hour)', 'bit-integrations'),
+
+    'Code' => __('Code', 'bit-integrations'),
+
+    'Expiration Date (YYYY-MM-DD)' => __('Expiration Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'First Booking Date (YYYY-MM-DD)' => __('First Booking Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Last Booking Date (YYYY-MM-DD)' => __('Last Booking Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Usage Limit' => __('Usage Limit', 'bit-integrations'),
+
+    'Number of Clients' => __('Number of Clients', 'bit-integrations'),
+
+    'Reservation ID' => __('Reservation ID', 'bit-integrations'),
+
+    'On Hold' => __('On Hold', 'bit-integrations'),
+
+    'Fixed' => __('Fixed', 'bit-integrations'),
+
+    'Leave Employee and Location empty to let the plugin select them. Leave Status empty to use the plugin confirmation settings.' => __('Leave Employee and Location empty to let the plugin select them. Leave Status empty to use the plugin confirmation settings.', 'bit-integrations'),
+
+    'Map the Reservation ID when the booking has more than one reservation. Leave Employee and Location empty to keep the current values.' => __('Map the Reservation ID when the booking has more than one reservation. Leave Employee and Location empty to keep the current values.', 'bit-integrations'),
+
+    'The booking must be confirmed and have a customer email.' => __('The booking must be confirmed and have a customer email.', 'bit-integrations'),
+
+    'Leave the options empty to use the Pending status, the manual gateway and the site currency.' => __('Leave the options empty to use the Pending status, the manual gateway and the site currency.', 'bit-integrations'),
+
+    'Leave Discount Type empty to use a fixed discount. Leave Services empty to use the coupon for all services.' => __('Leave Discount Type empty to use a fixed discount. Leave Services empty to use the coupon for all services.', 'bit-integrations'),
+
+    'Map an email or a phone. Each customer needs one of them.' => __('Map an email or a phone. Each customer needs one of them.', 'bit-integrations'),
+
+    'You cannot delete a customer that has bookings. Delete the bookings first.' => __('You cannot delete a customer that has bookings. Delete the bookings first.', 'bit-integrations'),
+
+    'When a WordPress user has the customer email, the customer is linked to that user.' => __('When a WordPress user has the customer email, the customer is linked to that user.', 'bit-integrations'),
+
+    'Fields that you do not map and options that you do not select keep their current value. Selected services replace the current services.' => __('Fields that you do not map and options that you do not select keep their current value. Selected services replace the current services.', 'bit-integrations'),
+
+    'To use this integration, install and activate the MotoPress Hotel Booking plugin on your site.' => __('To use this integration, install and activate the MotoPress Hotel Booking plugin on your site.', 'bit-integrations'),
+
+    'The accommodation types are loaded.' => __('The accommodation types are loaded.', 'bit-integrations'),
+
+    'The accommodation types did not load. Try again.' => __('The accommodation types did not load. Try again.', 'bit-integrations'),
+
+    'The accommodations are loaded.' => __('The accommodations are loaded.', 'bit-integrations'),
+
+    'The accommodations did not load. Try again.' => __('The accommodations did not load. Try again.', 'bit-integrations'),
+
+    'The rates are loaded.' => __('The rates are loaded.', 'bit-integrations'),
+
+    'The rates did not load. Try again.' => __('The rates did not load. Try again.', 'bit-integrations'),
+
+    'The countries are loaded.' => __('The countries are loaded.', 'bit-integrations'),
+
+    'The countries did not load. Try again.' => __('The countries did not load. Try again.', 'bit-integrations'),
+
+    'The note authors are loaded.' => __('The note authors are loaded.', 'bit-integrations'),
+
+    'The note authors did not load. Try again.' => __('The note authors did not load. Try again.', 'bit-integrations'),
+
+    'Select an accommodation type to continue.' => __('Select an accommodation type to continue.', 'bit-integrations'),
+
+    'Accommodation Type' => __('Accommodation Type', 'bit-integrations'),
+
+    'Refresh Accommodation Types' => __('Refresh Accommodation Types', 'bit-integrations'),
+
+    'Accommodation' => __('Accommodation', 'bit-integrations'),
+
+    'Refresh Accommodations' => __('Refresh Accommodations', 'bit-integrations'),
+
+    'Rate' => __('Rate', 'bit-integrations'),
+
+    'Refresh Countries' => __('Refresh Countries', 'bit-integrations'),
+
+    'Accommodation Types' => __('Accommodation Types', 'bit-integrations'),
+
+    'MotoPress Hotel Booking Fields' => __('MotoPress Hotel Booking Fields', 'bit-integrations'),
+
+    'Update Booking Customer' => __('Update Booking Customer', 'bit-integrations'),
+
+    'Add Booking Note' => __('Add Booking Note', 'bit-integrations'),
+
+    'Create Accommodation Type' => __('Create Accommodation Type', 'bit-integrations'),
+
+    'Create Accommodation' => __('Create Accommodation', 'bit-integrations'),
+
+    'Block Dates' => __('Block Dates', 'bit-integrations'),
+
+    'Remove Blocked Dates' => __('Remove Blocked Dates', 'bit-integrations'),
+
+    'Customer (customer ID or email)' => __('Customer (customer ID or email)', 'bit-integrations'),
+
+    'State or County' => __('State or County', 'bit-integrations'),
+
+    '(YYYY-MM-DD)' => __('(YYYY-MM-DD)', 'bit-integrations'),
+
+    'Check-in Date' => __('Check-in Date', 'bit-integrations'),
+
+    'Check-out Date' => __('Check-out Date', 'bit-integrations'),
+
+    'Adults' => __('Adults', 'bit-integrations'),
+
+    'Children' => __('Children', 'bit-integrations'),
+
+    'Guest Name' => __('Guest Name', 'bit-integrations'),
+
+    'Customer Note' => __('Customer Note', 'bit-integrations'),
+
+    'Total Capacity' => __('Total Capacity', 'bit-integrations'),
+
+    'Bed Type' => __('Bed Type', 'bit-integrations'),
+
+    'View' => __('View', 'bit-integrations'),
+
+    'Number of Accommodations' => __('Number of Accommodations', 'bit-integrations'),
+
+    'Check-in After' => __('Check-in After', 'bit-integrations'),
+
+    'Check-out Before' => __('Check-out Before', 'bit-integrations'),
+
+    'Minimum Nights' => __('Minimum Nights', 'bit-integrations'),
+
+    'Maximum Nights' => __('Maximum Nights', 'bit-integrations'),
+
+    'Minimum Days Before Check-in' => __('Minimum Days Before Check-in', 'bit-integrations'),
+
+    'Maximum Days Before Check-in' => __('Maximum Days Before Check-in', 'bit-integrations'),
+
+    'Blocked Dates ID' => __('Blocked Dates ID', 'bit-integrations'),
+
+    'Pending Admin' => __('Pending Admin', 'bit-integrations'),
+
+    'Pending User Confirmation' => __('Pending User Confirmation', 'bit-integrations'),
+
+    'Fixed Amount per Accommodation' => __('Fixed Amount per Accommodation', 'bit-integrations'),
+
+    'Fixed Amount per Accommodation per Day' => __('Fixed Amount per Accommodation per Day', 'bit-integrations'),
+
+    'Create WordPress Account' => __('Create WordPress Account', 'bit-integrations'),
+
+    'Create a WordPress user account and email the login details' => __('Create a WordPress user account and email the login details', 'bit-integrations'),
+
+    'Block Check-in Only' => __('Block Check-in Only', 'bit-integrations'),
+
+    'Block only check-in on these dates' => __('Block only check-in on these dates', 'bit-integrations'),
+
+    'Block Check-out Only' => __('Block Check-out Only', 'bit-integrations'),
+
+    'Block only check-out on these dates' => __('Block only check-out on these dates', 'bit-integrations'),
+
+    'Block Stay-in' => __('Block Stay-in', 'bit-integrations'),
+
+    'Block stays on these dates' => __('Block stays on these dates', 'bit-integrations'),
+
+    'Leave Accommodation and Rate empty to use the first free accommodation and the first available rate. Leave Status empty to create a confirmed booking.' => __('Leave Accommodation and Rate empty to use the first free accommodation and the first available rate. Leave Status empty to create a confirmed booking.', 'bit-integrations'),
+
+    'Fields that you do not map keep their current value. A new email moves the booking to the customer with that email.' => __('Fields that you do not map keep their current value. A new email moves the booking to the customer with that email.', 'bit-integrations'),
+
+    'Leave Author empty to add the note as the current user or the first administrator.' => __('Leave Author empty to add the note as the current user or the first administrator.', 'bit-integrations'),
+
+    'Leave Status and Payment Gateway empty to create a pending manual payment.' => __('Leave Status and Payment Gateway empty to create a pending manual payment.', 'bit-integrations'),
+
+    'With Create WordPress Account on, a WordPress user with the same email is linked to the customer.' => __('With Create WordPress Account on, a WordPress user with the same email is linked to the customer.', 'bit-integrations'),
+
+    'Map Number of Accommodations to create accommodations of the new type.' => __('Map Number of Accommodations to create accommodations of the new type.', 'bit-integrations'),
+
+    'Leave Discount Type empty to use a percentage discount. Leave Accommodation Types empty to use the coupon for all types.' => __('Leave Discount Type empty to use a percentage discount. Leave Accommodation Types empty to use the coupon for all types.', 'bit-integrations'),
+
+    'Leave Accommodation Type and Accommodation empty to block all accommodations.' => __('Leave Accommodation Type and Accommodation empty to block all accommodations.', 'bit-integrations'),
+
     'Address1' => __('Address1', 'bit-integrations'),
 
     'Address2' => __('Address2', 'bit-integrations'),
@@ -8786,8 +9844,6 @@ $bit_integrations_i18n_strings = array(
 
     'Remove Tag from Contact' => __('Remove Tag from Contact', 'bit-integrations'),
 
-    'Create List' => __('Create List', 'bit-integrations'),
-
     'Add Contact to List' => __('Add Contact to List', 'bit-integrations'),
 
     'Remove Contact from List' => __('Remove Contact from List', 'bit-integrations'),
@@ -8795,8 +9851,6 @@ $bit_integrations_i18n_strings = array(
     'Send Campaign Email to Contact' => __('Send Campaign Email to Contact', 'bit-integrations'),
 
     'Photo URL' => __('Photo URL', 'bit-integrations'),
-
-    'Email Body' => __('Email Body', 'bit-integrations'),
 
     'Deactive' => __('Deactive', 'bit-integrations'),
 
@@ -8872,8 +9926,6 @@ $bit_integrations_i18n_strings = array(
 
     'Select Owner (User):' => __('Select Owner (User):', 'bit-integrations'),
 
-    'Refresh Users' => __('Refresh Users', 'bit-integrations'),
-
     'Select Row:' => __('Select Row:', 'bit-integrations'),
 
     'Refresh Rows' => __('Refresh Rows', 'bit-integrations'),
@@ -8914,8 +9966,6 @@ $bit_integrations_i18n_strings = array(
 
     'NiroHelp custom fields are fetched.' => __('NiroHelp custom fields are fetched.', 'bit-integrations'),
 
-    'Select a status to continue.' => __('Select a status to continue.', 'bit-integrations'),
-
     'Select an agent to continue.' => __('Select an agent to continue.', 'bit-integrations'),
 
     'Select a sentiment to continue.' => __('Select a sentiment to continue.', 'bit-integrations'),
@@ -8930,15 +9980,11 @@ $bit_integrations_i18n_strings = array(
 
     'NiroHelp Fields' => __('NiroHelp Fields', 'bit-integrations'),
 
-    'Update Ticket' => __('Update Ticket', 'bit-integrations'),
-
     'Change Ticket Status' => __('Change Ticket Status', 'bit-integrations'),
 
     'Assign Agent' => __('Assign Agent', 'bit-integrations'),
 
     'Set Sentiment' => __('Set Sentiment', 'bit-integrations'),
-
-    'Delete Ticket' => __('Delete Ticket', 'bit-integrations'),
 
     'Add Reply' => __('Add Reply', 'bit-integrations'),
 
@@ -8960,19 +10006,13 @@ $bit_integrations_i18n_strings = array(
 
     'Add Agent' => __('Add Agent', 'bit-integrations'),
 
-    'Ticket ID' => __('Ticket ID', 'bit-integrations'),
-
     'Doc ID' => __('Doc ID', 'bit-integrations'),
-
-    'Customer Name' => __('Customer Name', 'bit-integrations'),
 
     'Due in Days' => __('Due in Days', 'bit-integrations'),
 
     'Max Open Tickets' => __('Max Open Tickets', 'bit-integrations'),
 
     'Waiting' => __('Waiting', 'bit-integrations'),
-
-    'On Hold' => __('On Hold', 'bit-integrations'),
 
     'Reopened' => __('Reopened', 'bit-integrations'),
 
@@ -8999,8 +10039,6 @@ $bit_integrations_i18n_strings = array(
     'Set the ticket urgency.' => __('Set the ticket urgency.', 'bit-integrations'),
 
     'Set the ticket product.' => __('Set the ticket product.', 'bit-integrations'),
-
-    'Reason' => __('Reason', 'bit-integrations'),
 
     'Set the ticket reason.' => __('Set the ticket reason.', 'bit-integrations'),
 
@@ -9166,8 +10204,6 @@ $bit_integrations_i18n_strings = array(
 
     'Add Custom Tags' => __('Add Custom Tags', 'bit-integrations'),
 
-    'SMS' => __('SMS', 'bit-integrations'),
-
     'Channels' => __('Channels', 'bit-integrations'),
 
     'Email Status:' => __('Email Status:', 'bit-integrations'),
@@ -9229,8 +10265,6 @@ $bit_integrations_i18n_strings = array(
     'Organization Name' => __('Organization Name', 'bit-integrations'),
 
     'Address Title' => __('Address Title', 'bit-integrations'),
-
-    'Address Line 1' => __('Address Line 1', 'bit-integrations'),
 
     'County' => __('County', 'bit-integrations'),
 
@@ -9628,8 +10662,6 @@ $bit_integrations_i18n_strings = array(
 
     'Pointics channels fetch failed. Please try again' => __('Pointics channels fetch failed. Please try again', 'bit-integrations'),
 
-    'Channel:' => __('Channel:', 'bit-integrations'),
-
     'Refresh Channels' => __('Refresh Channels', 'bit-integrations'),
 
     'Pointics Fields' => __('Pointics Fields', 'bit-integrations'),
@@ -9852,8 +10884,6 @@ $bit_integrations_i18n_strings = array(
 
     'Integration name cannot be empty.' => __('Integration name cannot be empty.', 'bit-integrations'),
 
-    'Discount Type' => __('Discount Type', 'bit-integrations'),
-
     'Set the coupon discount type' => __('Set the coupon discount type', 'bit-integrations'),
 
     'Update the coupon discount type' => __('Update the coupon discount type', 'bit-integrations'),
@@ -9908,8 +10938,6 @@ $bit_integrations_i18n_strings = array(
 
     'Maximum Amount' => __('Maximum Amount', 'bit-integrations'),
 
-    'Usage Limit' => __('Usage Limit', 'bit-integrations'),
-
     'Usage Limit Per User' => __('Usage Limit Per User', 'bit-integrations'),
 
     'Product IDs (comma separated)' => __('Product IDs (comma separated)', 'bit-integrations'),
@@ -9923,8 +10951,6 @@ $bit_integrations_i18n_strings = array(
     'Email Restrictions (comma separated)' => __('Email Restrictions (comma separated)', 'bit-integrations'),
 
     'Expiry Date (YYYY-MM-DD)' => __('Expiry Date (YYYY-MM-DD)', 'bit-integrations'),
-
-    'Start Date (YYYY-MM-DD)' => __('Start Date (YYYY-MM-DD)', 'bit-integrations'),
 
     'Current Coupon Code' => __('Current Coupon Code', 'bit-integrations'),
 
@@ -10384,35 +11410,19 @@ $bit_integrations_i18n_strings = array(
 
     'User Meta Field Mappping' => __('User Meta Field Mappping', 'bit-integrations'),
 
-    'Send Notifications' => __('Send Notifications', 'bit-integrations'),
-
     'Send the plugin booking emails' => __('Send the plugin booking emails', 'bit-integrations'),
 
     'Delete the bookings. Without it, the bookings move to the trash.' => __('Delete the bookings. Without it, the bookings move to the trash.', 'bit-integrations'),
 
     'To use this integration, install and activate the Five Star Restaurant Reservations plugin on your site.' => __('To use this integration, install and activate the Five Star Restaurant Reservations plugin on your site.', 'bit-integrations'),
 
-    'The statuses are loaded.' => __('The statuses are loaded.', 'bit-integrations'),
-
-    'The statuses did not load. Try again.' => __('The statuses did not load. Try again.', 'bit-integrations'),
-
-    'The locations are loaded.' => __('The locations are loaded.', 'bit-integrations'),
-
-    'The locations did not load. Try again.' => __('The locations did not load. Try again.', 'bit-integrations'),
-
     'The tables are loaded.' => __('The tables are loaded.', 'bit-integrations'),
 
     'The tables did not load. Try again.' => __('The tables did not load. Try again.', 'bit-integrations'),
 
-    'Select a location to continue.' => __('Select a location to continue.', 'bit-integrations'),
-
     'Select one or more tables to continue.' => __('Select one or more tables to continue.', 'bit-integrations'),
 
-    '(optional)' => __('(optional)', 'bit-integrations'),
-
     'Leave Status empty to let the plugin set the status from its booking rules.' => __('Leave Status empty to let the plugin set the status from its booking rules.', 'bit-integrations'),
-
-    'Leave Status empty to keep the current status.' => __('Leave Status empty to keep the current status.', 'bit-integrations'),
 
     'Tables' => __('Tables', 'bit-integrations'),
 
@@ -10422,17 +11432,11 @@ $bit_integrations_i18n_strings = array(
 
     'Five Star Restaurant Reservations Fields' => __('Five Star Restaurant Reservations Fields', 'bit-integrations'),
 
-    'Change Booking Status' => __('Change Booking Status', 'bit-integrations'),
-
     'Assign Tables' => __('Assign Tables', 'bit-integrations'),
 
     'Trash Booking' => __('Trash Booking', 'bit-integrations'),
 
-    'Restore Booking' => __('Restore Booking', 'bit-integrations'),
-
     'Delete Bookings by Email' => __('Delete Bookings by Email', 'bit-integrations'),
-
-    'Send Email to Customer' => __('Send Email to Customer', 'bit-integrations'),
 
     'Ban Email' => __('Ban Email', 'bit-integrations'),
 
@@ -10441,8 +11445,6 @@ $bit_integrations_i18n_strings = array(
     'Party Size' => __('Party Size', 'bit-integrations'),
 
     'The plugin checks capacity, tables and duplicate bookings. Opening hours do not apply to this action.' => __('The plugin checks capacity, tables and duplicate bookings. Opening hours do not apply to this action.', 'bit-integrations'),
-
-    'Fields that you do not map keep their current value.' => __('Fields that you do not map keep their current value.', 'bit-integrations'),
 
     'You can use the plugin template tags in the message, for example {user_name}.' => __('You can use the plugin template tags in the message, for example {user_name}.', 'bit-integrations'),
 
@@ -10529,8 +11531,6 @@ $bit_integrations_i18n_strings = array(
 
     'Refund Order' => __('Refund Order', 'bit-integrations'),
 
-    'Create Payment' => __('Create Payment', 'bit-integrations'),
-
     'Create Notification' => __('Create Notification', 'bit-integrations'),
 
     'Find WordPress User by Email' => __('Find WordPress User by Email', 'bit-integrations'),
@@ -10542,8 +11542,6 @@ $bit_integrations_i18n_strings = array(
     'Agent ID' => __('Agent ID', 'bit-integrations'),
 
     'Find Agent by Email' => __('Find Agent by Email', 'bit-integrations'),
-
-    'Duration (minutes)' => __('Duration (minutes)', 'bit-integrations'),
 
     'Capacity' => __('Capacity', 'bit-integrations'),
 
@@ -10580,8 +11578,6 @@ $bit_integrations_i18n_strings = array(
     'On hold' => __('On hold', 'bit-integrations'),
 
     'Pay Later' => __('Pay Later', 'bit-integrations'),
-
-    'Cash' => __('Cash', 'bit-integrations'),
 
     'Credit / Debit Card' => __('Credit / Debit Card', 'bit-integrations'),
 
@@ -10865,8 +11861,6 @@ $bit_integrations_i18n_strings = array(
 
     'Waiting on someone else' => __('Waiting on someone else', 'bit-integrations'),
 
-    'Deferred' => __('Deferred', 'bit-integrations'),
-
     'Refresh Custom Action' => __('Refresh Custom Action', 'bit-integrations'),
 
     'Select Campaign:' => __('Select Campaign:', 'bit-integrations'),
@@ -10964,6 +11958,124 @@ $bit_integrations_i18n_strings = array(
     'Select Owner:' => __('Select Owner:', 'bit-integrations'),
 
     'Salesmate Fields' => __('Salesmate Fields', 'bit-integrations'),
+
+    'Check Availability' => __('Check Availability', 'bit-integrations'),
+
+    'Do not book the time when the salon is not available' => __('Do not book the time when the salon is not available', 'bit-integrations'),
+
+    'Create a customer account from the email when no account exists' => __('Create a customer account from the email when no account exists', 'bit-integrations'),
+
+    'Send the Salon Booking System emails and messages for this booking' => __('Send the Salon Booking System emails and messages for this booking', 'bit-integrations'),
+
+    'Send Welcome Email' => __('Send Welcome Email', 'bit-integrations'),
+
+    'Email the login details to the new customer' => __('Email the login details to the new customer', 'bit-integrations'),
+
+    'Delete Bookings' => __('Delete Bookings', 'bit-integrations'),
+
+    'Also delete all bookings of the customer' => __('Also delete all bookings of the customer', 'bit-integrations'),
+
+    'To use this integration, install and activate the Salon Booking System plugin on your site.' => __('To use this integration, install and activate the Salon Booking System plugin on your site.', 'bit-integrations'),
+
+    'The assistants are loaded.' => __('The assistants are loaded.', 'bit-integrations'),
+
+    'The assistants did not load. Try again.' => __('The assistants did not load. Try again.', 'bit-integrations'),
+
+    'The categories are loaded.' => __('The categories are loaded.', 'bit-integrations'),
+
+    'The categories did not load. Try again.' => __('The categories did not load. Try again.', 'bit-integrations'),
+
+    'The required customer fields did not load. Try again.' => __('The required customer fields did not load. Try again.', 'bit-integrations'),
+
+    'Select one or more services to continue.' => __('Select one or more services to continue.', 'bit-integrations'),
+
+    'Select the recipients to continue.' => __('Select the recipients to continue.', 'bit-integrations'),
+
+    'Select an attendance result to continue.' => __('Select an attendance result to continue.', 'bit-integrations'),
+
+    'Assistant' => __('Assistant', 'bit-integrations'),
+
+    'Refresh Assistants' => __('Refresh Assistants', 'bit-integrations'),
+
+    'Leave Status empty to use the default status from the salon settings.' => __('Leave Status empty to use the default status from the salon settings.', 'bit-integrations'),
+
+    'Recipients' => __('Recipients', 'bit-integrations'),
+
+    'Attendance Result' => __('Attendance Result', 'bit-integrations'),
+
+    'Salon Booking System Fields' => __('Salon Booking System Fields', 'bit-integrations'),
+
+    'Send Booking Summary Email' => __('Send Booking Summary Email', 'bit-integrations'),
+
+    'Set Attendance Result' => __('Set Attendance Result', 'bit-integrations'),
+
+    'Move Service to Trash' => __('Move Service to Trash', 'bit-integrations'),
+
+    'Create Assistant' => __('Create Assistant', 'bit-integrations'),
+
+    'Update Assistant' => __('Update Assistant', 'bit-integrations'),
+
+    'Move Assistant to Trash' => __('Move Assistant to Trash', 'bit-integrations'),
+
+    'Customer (user ID or email)' => __('Customer (user ID or email)', 'bit-integrations'),
+
+    'Assistant ID' => __('Assistant ID', 'bit-integrations'),
+
+    'Phone Prefix (for example +1)' => __('Phone Prefix (for example +1)', 'bit-integrations'),
+
+    'Time (HH:MM, 24-hour)' => __('Time (HH:MM, 24-hour)', 'bit-integrations'),
+
+    'Admin Note' => __('Admin Note', 'bit-integrations'),
+
+    'Personal Note' => __('Personal Note', 'bit-integrations'),
+
+    'Duration (HH:MM)' => __('Duration (HH:MM)', 'bit-integrations'),
+
+    'Units per Session' => __('Units per Session', 'bit-integrations'),
+
+    'Delivered Part (0.1 to 0.9)' => __('Delivered Part (0.1 to 0.9)', 'bit-integrations'),
+
+    'Collected Amount' => __('Collected Amount', 'bit-integrations'),
+
+    'Waive Reason' => __('Waive Reason', 'bit-integrations'),
+
+    'Customer and Admin' => __('Customer and Admin', 'bit-integrations'),
+
+    'Admin' => __('Admin', 'bit-integrations'),
+
+    'Attended' => __('Attended', 'bit-integrations'),
+
+    'Partial show' => __('Partial show', 'bit-integrations'),
+
+    'Late cancellation' => __('Late cancellation', 'bit-integrations'),
+
+    'Excused' => __('Excused', 'bit-integrations'),
+
+    'No Assistant Needed' => __('No Assistant Needed', 'bit-integrations'),
+
+    'Customers book this service without an assistant' => __('Customers book this service without an assistant', 'bit-integrations'),
+
+    'Exclusive' => __('Exclusive', 'bit-integrations'),
+
+    'Customers cannot book other services in the same booking' => __('Customers cannot book other services in the same booking', 'bit-integrations'),
+
+    'Secondary' => __('Secondary', 'bit-integrations'),
+
+    'Customers can book this service only with a main service' => __('Customers can book this service only with a main service', 'bit-integrations'),
+
+    'Hide on Front End' => __('Hide on Front End', 'bit-integrations'),
+
+    'Do not show this service on the booking form' => __('Do not show this service on the booking form', 'bit-integrations'),
+
+    'Map Customer to book for an existing customer: empty contact fields then use the customer profile. When the salon uses assistants, select an assistant to use Check Availability.' => __('Map Customer to book for an existing customer: empty contact fields then use the customer profile. When the salon uses assistants, select an assistant to use Check Availability.', 'bit-integrations'),
+
+    'Only confirmed bookings that already ended can get a result. Use Excused for other bookings. Map Delivered Part only for Partial show.' => __('Only confirmed bookings that already ended can get a result. Use Excused for other bookings. Map Delivered Part only for Partial show.', 'bit-integrations'),
+
+    'The email is also the login name of the customer account.' => __('The email is also the login name of the customer account.', 'bit-integrations'),
+
+    'The bookings of the customer stay in the salon. Turn on Delete Bookings to delete them too.' => __('The bookings of the customer stay in the salon. Turn on Delete Bookings to delete them too.', 'bit-integrations'),
+
+    'Fields that you do not map and options that you do not select keep their current value. Selected categories replace the current categories.' => __('Fields that you do not map and options that you do not select keep their current value. Selected categories replace the current categories.', 'bit-integrations'),
 
     'To use Secure Custom Fields integration, make sure the Secure Custom Fields plugin is installed and active on your site.' => __('To use Secure Custom Fields integration, make sure the Secure Custom Fields plugin is installed and active on your site.', 'bit-integrations'),
 
@@ -11247,10 +12359,6 @@ $bit_integrations_i18n_strings = array(
     'Country Code (2 letters)' => __('Country Code (2 letters)', 'bit-integrations'),
 
     'Referrer URL' => __('Referrer URL', 'bit-integrations'),
-
-    'From Name' => __('From Name', 'bit-integrations'),
-
-    'From Email' => __('From Email', 'bit-integrations'),
 
     'Reply To Email' => __('Reply To Email', 'bit-integrations'),
 
@@ -11724,6 +12832,66 @@ $bit_integrations_i18n_strings = array(
 
     'SystemeIO Fields' => __('SystemeIO Fields', 'bit-integrations'),
 
+    'Update Table' => __('Update Table', 'bit-integrations'),
+
+    'Add Row' => __('Add Row', 'bit-integrations'),
+
+    'Show or Hide Row' => __('Show or Hide Row', 'bit-integrations'),
+
+    'Add Column' => __('Add Column', 'bit-integrations'),
+
+    'Delete Column' => __('Delete Column', 'bit-integrations'),
+
+    'Show or Hide Column' => __('Show or Hide Column', 'bit-integrations'),
+
+    'Update Cell' => __('Update Cell', 'bit-integrations'),
+
+    'Table ID' => __('Table ID', 'bit-integrations'),
+
+    'Insert Before Row' => __('Insert Before Row', 'bit-integrations'),
+
+    'Column' => __('Column', 'bit-integrations'),
+
+    'Insert Before Column' => __('Insert Before Column', 'bit-integrations'),
+
+    'Table Name' => __('Table Name', 'bit-integrations'),
+
+    'Rows' => __('Rows', 'bit-integrations'),
+
+    'Header Text' => __('Header Text', 'bit-integrations'),
+
+    'Find the table ID on the TablePress All Tables screen. To use one table, select Custom and enter its ID.' => __('Find the table ID on the TablePress All Tables screen. To use one table, select Custom and enter its ID.', 'bit-integrations'),
+
+    'TablePress creates an empty table. Rows multiplied by Columns must be 100000 or less. Set Rows to 1 to start with only a header row, then use Add Row to add data.' => __('TablePress creates an empty table. Rows multiplied by Columns must be 100000 or less. Set Rows to 1 to start with only a header row, then use Add Row to add data.', 'bit-integrations'),
+
+    'Map a name, a description or both. A field that you do not map keeps its value.' => __('Map a name, a description or both. A field that you do not map keeps its value.', 'bit-integrations'),
+
+    'Use the column letters from the TablePress editor. Columns that you do not map get an empty cell. Without Insert Before Row, the row goes after the last row, above any footer rows.' => __('Use the column letters from the TablePress editor. Columns that you do not map get an empty cell. Without Insert Before Row, the row goes after the last row, above any footer rows.', 'bit-integrations'),
+
+    'Use the row number from the TablePress editor. Only the mapped columns change, and an empty value keeps the current cell value.' => __('Use the row number from the TablePress editor. Only the mapped columns change, and an empty value keeps the current cell value.', 'bit-integrations'),
+
+    'Use the row number from the TablePress editor. Row 1 is the first row.' => __('Use the row number from the TablePress editor. Row 1 is the first row.', 'bit-integrations'),
+
+    'Hidden rows stay in the table, but visitors do not see them.' => __('Hidden rows stay in the table, but visitors do not see them.', 'bit-integrations'),
+
+    'Map a column letter in Insert Before Column, or leave it empty to add the column after the last column. Row 1 of the new column gets the Header Text.' => __('Map a column letter in Insert Before Column, or leave it empty to add the column after the last column. Row 1 of the new column gets the Header Text.', 'bit-integrations'),
+
+    'Use the column letter from the TablePress editor, for example B.' => __('Use the column letter from the TablePress editor, for example B.', 'bit-integrations'),
+
+    'Hidden columns stay in the table, but visitors do not see them.' => __('Hidden columns stay in the table, but visitors do not see them.', 'bit-integrations'),
+
+    'Use the column letter and the row number from the TablePress editor, for example B and 3. An empty value clears the cell.' => __('Use the column letter and the row number from the TablePress editor, for example B and 3. An empty value clears the cell.', 'bit-integrations'),
+
+    'To use this integration, install and activate the TablePress plugin on your site.' => __('To use this integration, install and activate the TablePress plugin on your site.', 'bit-integrations'),
+
+    'Select Visible or Hidden to continue.' => __('Select Visible or Hidden to continue.', 'bit-integrations'),
+
+    'Map at least one column to continue.' => __('Map at least one column to continue.', 'bit-integrations'),
+
+    'Map a name or a description to continue.' => __('Map a name or a description to continue.', 'bit-integrations'),
+
+    'TablePress Fields' => __('TablePress Fields', 'bit-integrations'),
+
     'Filter by Tags' => __('Filter by Tags', 'bit-integrations'),
 
     'ALL' => __('ALL', 'bit-integrations'),
@@ -11783,6 +12951,8 @@ $bit_integrations_i18n_strings = array(
     'Create a Telegram bot with BotFather and copy the bot token.' => __('Create a Telegram bot with BotFather and copy the bot token.', 'bit-integrations'),
 
     'Chat list refreshed' => __('Chat list refreshed', 'bit-integrations'),
+
+    'No new chats found. Add the bot to the group or channel, post a message there, then refresh.' => __('No new chats found. Add the bot to the group or channel, post a message there, then refresh.', 'bit-integrations'),
 
     'Chat list refresh failed Cause:' => __('Chat list refresh failed Cause:', 'bit-integrations'),
 
@@ -11919,20 +13089,6 @@ $bit_integrations_i18n_strings = array(
     'Before the cost' => __('Before the cost', 'bit-integrations'),
 
     'After the cost' => __('After the cost', 'bit-integrations'),
-
-    'Monday' => __('Monday', 'bit-integrations'),
-
-    'Tuesday' => __('Tuesday', 'bit-integrations'),
-
-    'Wednesday' => __('Wednesday', 'bit-integrations'),
-
-    'Thursday' => __('Thursday', 'bit-integrations'),
-
-    'Friday' => __('Friday', 'bit-integrations'),
-
-    'Saturday' => __('Saturday', 'bit-integrations'),
-
-    'Sunday' => __('Sunday', 'bit-integrations'),
 
     'Event Status:' => __('Event Status:', 'bit-integrations'),
 
@@ -12186,6 +13342,134 @@ $bit_integrations_i18n_strings = array(
 
     'Vbout Fields' => __('Vbout Fields', 'bit-integrations'),
 
+    'Update Rental Status' => __('Update Rental Status', 'bit-integrations'),
+
+    'Send Booking Email' => __('Send Booking Email', 'bit-integrations'),
+
+    'Update Car' => __('Update Car', 'bit-integrations'),
+
+    'Opening Time' => __('Opening Time', 'bit-integrations'),
+
+    'Closing Time' => __('Closing Time', 'bit-integrations'),
+
+    'Pick-up Date and Time' => __('Pick-up Date and Time', 'bit-integrations'),
+
+    'Drop-off Date and Time' => __('Drop-off Date and Time', 'bit-integrations'),
+
+    'Customer Address' => __('Customer Address', 'bit-integrations'),
+
+    'Customer City' => __('Customer City', 'bit-integrations'),
+
+    'Customer ZIP Code' => __('Customer ZIP Code', 'bit-integrations'),
+
+    'Customer Information' => __('Customer Information', 'bit-integrations'),
+
+    'Administrator Notes' => __('Administrator Notes', 'bit-integrations'),
+
+    'Amount Paid' => __('Amount Paid', 'bit-integrations'),
+
+    'Car ID' => __('Car ID', 'bit-integrations'),
+
+    'Units' => __('Units', 'bit-integrations'),
+
+    'Starting Price' => __('Starting Price', 'bit-integrations'),
+
+    'Use the YYYY-MM-DD HH:MM format in the site time zone for dates, for example 2026-12-24 10:00. If the site uses a manual UTC offset, use UTC.' => __('Use the YYYY-MM-DD HH:MM format in the site time zone for dates, for example 2026-12-24 10:00. If the site uses a manual UTC offset, use UTC.', 'bit-integrations'),
+
+    'Leave a field unmapped to keep its current value.' => __('Leave a field unmapped to keep its current value.', 'bit-integrations'),
+
+    'Use the 24-hour HH:MM format for the opening and closing times. Map both times together.' => __('Use the 24-hour HH:MM format for the opening and closing times. Map both times together.', 'bit-integrations'),
+
+    'Changes made by this action do not start VikRentCar triggers.' => __('Changes made by this action do not start VikRentCar triggers.', 'bit-integrations'),
+
+    'VikRentCar checks that the car is available for the dates. The default status is Confirmed.' => __('VikRentCar checks that the car is available for the dates. The default status is Confirmed.', 'bit-integrations'),
+
+    'VikRentCar saves the customer when the first name, last name and email are all mapped.' => __('VikRentCar saves the customer when the first name, last name and email are all mapped.', 'bit-integrations'),
+
+    'The customer information and the administrator notes replace the current text.' => __('The customer information and the administrator notes replace the current text.', 'bit-integrations'),
+
+    'The action deletes the booking with any status. It does not cancel the booking first.' => __('The action deletes the booking with any status. It does not cancel the booking first.', 'bit-integrations'),
+
+    'Only a confirmed booking has a rental status.' => __('Only a confirmed booking has a rental status.', 'bit-integrations'),
+
+    'VikRentCar sends the booking email to the customer email of the booking.' => __('VikRentCar sends the booking email to the customer email of the booking.', 'bit-integrations'),
+
+    'Map a whole number of 1 or more for the units.' => __('Map a whole number of 1 or more for the units.', 'bit-integrations'),
+
+    'Standby' => __('Standby', 'bit-integrations'),
+
+    'Not started' => __('Not started', 'bit-integrations'),
+
+    'Started' => __('Started', 'bit-integrations'),
+
+    'Terminated' => __('Terminated', 'bit-integrations'),
+
+    'No show' => __('No show', 'bit-integrations'),
+
+    'Available' => __('Available', 'bit-integrations'),
+
+    'Not available' => __('Not available', 'bit-integrations'),
+
+    'Set the booking status. A confirmed booking blocks the car. The default is Confirmed.' => __('Set the booking status. A confirmed booking blocks the car. The default is Confirmed.', 'bit-integrations'),
+
+    'Pick-up Location' => __('Pick-up Location', 'bit-integrations'),
+
+    'Select the pick-up location.' => __('Select the pick-up location.', 'bit-integrations'),
+
+    'Drop-off Location' => __('Drop-off Location', 'bit-integrations'),
+
+    'Select the drop-off location.' => __('Select the drop-off location.', 'bit-integrations'),
+
+    'Customer Country' => __('Customer Country', 'bit-integrations'),
+
+    'Select the country of the customer.' => __('Select the country of the customer.', 'bit-integrations'),
+
+    'Send the VikRentCar booking email to the customer.' => __('Send the VikRentCar booking email to the customer.', 'bit-integrations'),
+
+    'Change the pick-up location of the booking.' => __('Change the pick-up location of the booking.', 'bit-integrations'),
+
+    'Change the drop-off location of the booking.' => __('Change the drop-off location of the booking.', 'bit-integrations'),
+
+    'Ignore Availability' => __('Ignore Availability', 'bit-integrations'),
+
+    'Confirm the booking even when the car is not available for the dates.' => __('Confirm the booking even when the car is not available for the dates.', 'bit-integrations'),
+
+    'Send the VikRentCar cancellation email to the customer.' => __('Send the VikRentCar cancellation email to the customer.', 'bit-integrations'),
+
+    'Attach PDF' => __('Attach PDF', 'bit-integrations'),
+
+    'Attach the booking PDF. A cancelled booking gets no PDF.' => __('Attach the booking PDF. A cancelled booking gets no PDF.', 'bit-integrations'),
+
+    'Availability' => __('Availability', 'bit-integrations'),
+
+    'Set the availability. Customers cannot book a car that is not available.' => __('Set the availability. Customers cannot book a car that is not available.', 'bit-integrations'),
+
+    'Install and activate the VikRentCar plugin to use this integration.' => __('Install and activate the VikRentCar plugin to use this integration.', 'bit-integrations'),
+
+    'Cars fetched successfully.' => __('Cars fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the cars. Try again.' => __('Could not fetch the cars. Try again.', 'bit-integrations'),
+
+    'Locations fetched successfully.' => __('Locations fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the locations. Try again.' => __('Could not fetch the locations. Try again.', 'bit-integrations'),
+
+    'Countries fetched successfully.' => __('Countries fetched successfully.', 'bit-integrations'),
+
+    'Could not fetch the countries. Try again.' => __('Could not fetch the countries. Try again.', 'bit-integrations'),
+
+    'Car is not selected. Select a car.' => __('Car is not selected. Select a car.', 'bit-integrations'),
+
+    'Rental status is not selected. Select a rental status.' => __('Rental status is not selected. Select a rental status.', 'bit-integrations'),
+
+    'Car:' => __('Car:', 'bit-integrations'),
+
+    'Refresh Cars' => __('Refresh Cars', 'bit-integrations'),
+
+    'Rental Status:' => __('Rental Status:', 'bit-integrations'),
+
+    'VikRentCar Fields' => __('VikRentCar Fields', 'bit-integrations'),
+
     'Please select a post type!' => __('Please select a post type!', 'bit-integrations'),
 
     'Please select a post status!' => __('Please select a post status!', 'bit-integrations'),
@@ -12248,8 +13532,6 @@ $bit_integrations_i18n_strings = array(
 
     'Default' => __('Default', 'bit-integrations'),
 
-    'Fixed' => __('Fixed', 'bit-integrations'),
-
     'Commission Amount' => __('Commission Amount', 'bit-integrations'),
 
     'Admin Message' => __('Admin Message', 'bit-integrations'),
@@ -12283,15 +13565,11 @@ $bit_integrations_i18n_strings = array(
 
     'Set Booking As Paid' => __('Set Booking As Paid', 'bit-integrations'),
 
-    'Create Staff Member' => __('Create Staff Member', 'bit-integrations'),
-
     'Booking Date/Time' => __('Booking Date/Time', 'bit-integrations'),
 
     'Time Offset' => __('Time Offset', 'bit-integrations'),
 
     'Cancelled By (customer/administrator/auto)' => __('Cancelled By (customer/administrator/auto)', 'bit-integrations'),
-
-    'Amount Paid' => __('Amount Paid', 'bit-integrations'),
 
     'Percentage Discount' => __('Percentage Discount', 'bit-integrations'),
 
@@ -12332,8 +13610,6 @@ $bit_integrations_i18n_strings = array(
     'All coupons fetched successfully' => __('All coupons fetched successfully', 'bit-integrations'),
 
     'Webba Booking coupons fetch failed. Please try again' => __('Webba Booking coupons fetch failed. Please try again', 'bit-integrations'),
-
-    'Staff Member:' => __('Staff Member:', 'bit-integrations'),
 
     'Service Category:' => __('Service Category:', 'bit-integrations'),
 
@@ -12521,29 +13797,165 @@ $bit_integrations_i18n_strings = array(
 
     'WishlistMember Fields' => __('WishlistMember Fields', 'bit-integrations'),
 
-    'Customer Field Map can\'t be empty' => __('Customer Field Map can\'t be empty', 'bit-integrations'),
-
-    'Product Field Map can\'t be empty' => __('Product Field Map can\'t be empty', 'bit-integrations'),
-
-    'Change Status Field Map can\'t be empty' => __('Change Status Field Map can\'t be empty', 'bit-integrations'),
-
-    'To use WooCommerce integration, make sure the WooCommerce plugin is installed and active on your site.' => __('To use WooCommerce integration, make sure the WooCommerce plugin is installed and active on your site.', 'bit-integrations'),
-
-    'Flexible Checkout Fields are a feature available in the Pro version.' => __('Flexible Checkout Fields are a feature available in the Pro version.', 'bit-integrations'),
-
-    'Subscription product refreshed' => __('Subscription product refreshed', 'bit-integrations'),
-
-    'Failed to fetching subscription product. please try again' => __('Failed to fetching subscription product. please try again', 'bit-integrations'),
-
-    'Create-Customer' => __('Create-Customer', 'bit-integrations'),
-
-    'Create-Product' => __('Create-Product', 'bit-integrations'),
+    'Order' => __('Order', 'bit-integrations'),
 
     'Create-Order' => __('Create-Order', 'bit-integrations'),
 
     'Change Order Status' => __('Change Order Status', 'bit-integrations'),
 
+    'Add Order Note' => __('Add Order Note', 'bit-integrations'),
+
+    'Add or Update Order Meta' => __('Add or Update Order Meta', 'bit-integrations'),
+
+    'Create-Customer' => __('Create-Customer', 'bit-integrations'),
+
+    'Create-Product' => __('Create-Product', 'bit-integrations'),
+
+    'Update Product Stock' => __('Update Product Stock', 'bit-integrations'),
+
+    'Update Product Status' => __('Update Product Status', 'bit-integrations'),
+
+    'Update Product Price' => __('Update Product Price', 'bit-integrations'),
+
+    'Product Variation' => __('Product Variation', 'bit-integrations'),
+
+    'Create Product Variation' => __('Create Product Variation', 'bit-integrations'),
+
+    'Update Product Variation' => __('Update Product Variation', 'bit-integrations'),
+
+    'Product Taxonomy' => __('Product Taxonomy', 'bit-integrations'),
+
+    'Create Category, Tag, Brand or Shipping Class' => __('Create Category, Tag, Brand or Shipping Class', 'bit-integrations'),
+
+    'Update Category, Tag, Brand or Shipping Class' => __('Update Category, Tag, Brand or Shipping Class', 'bit-integrations'),
+
+    'Delete Category, Tag, Brand or Shipping Class' => __('Delete Category, Tag, Brand or Shipping Class', 'bit-integrations'),
+
+    'Product Attribute' => __('Product Attribute', 'bit-integrations'),
+
+    'Create Attribute' => __('Create Attribute', 'bit-integrations'),
+
+    'Update Attribute' => __('Update Attribute', 'bit-integrations'),
+
+    'Delete Attribute' => __('Delete Attribute', 'bit-integrations'),
+
+    'Add Attribute Terms' => __('Add Attribute Terms', 'bit-integrations'),
+
+    'Add Attribute to Product' => __('Add Attribute to Product', 'bit-integrations'),
+
+    'Remove Attribute from Product' => __('Remove Attribute from Product', 'bit-integrations'),
+
+    'Apply Coupon to Cart' => __('Apply Coupon to Cart', 'bit-integrations'),
+
+    'Remove Coupon from Cart' => __('Remove Coupon from Cart', 'bit-integrations'),
+
+    'Send Abandoned Cart Email' => __('Send Abandoned Cart Email', 'bit-integrations'),
+
+    'Change Coupon Code' => __('Change Coupon Code', 'bit-integrations'),
+
+    'Add Allowed Emails to Coupon' => __('Add Allowed Emails to Coupon', 'bit-integrations'),
+
+    'Create Product Review' => __('Create Product Review', 'bit-integrations'),
+
+    'Update Product Review' => __('Update Product Review', 'bit-integrations'),
+
+    'Approve Product Review' => __('Approve Product Review', 'bit-integrations'),
+
+    'Delete Product Review' => __('Delete Product Review', 'bit-integrations'),
+
     'Cancel Subscription' => __('Cancel Subscription', 'bit-integrations'),
+
+    'Billing Address 1' => __('Billing Address 1', 'bit-integrations'),
+
+    'Billing Post Code' => __('Billing Post Code', 'bit-integrations'),
+
+    'Billing Email' => __('Billing Email', 'bit-integrations'),
+
+    'Shipping First Name' => __('Shipping First Name', 'bit-integrations'),
+
+    'Shipping Last Name' => __('Shipping Last Name', 'bit-integrations'),
+
+    'Shipping Company' => __('Shipping Company', 'bit-integrations'),
+
+    'Shipping Address 1' => __('Shipping Address 1', 'bit-integrations'),
+
+    'Shipping Address 2' => __('Shipping Address 2', 'bit-integrations'),
+
+    'Shipping Post Code' => __('Shipping Post Code', 'bit-integrations'),
+
+    'Shipping Phone' => __('Shipping Phone', 'bit-integrations'),
+
+    'Sale Price' => __('Sale Price', 'bit-integrations'),
+
+    'Sale Start Date (YYYY-MM-DD)' => __('Sale Start Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'Sale End Date (YYYY-MM-DD)' => __('Sale End Date (YYYY-MM-DD)', 'bit-integrations'),
+
+    'SKU' => __('SKU', 'bit-integrations'),
+
+    'Weight' => __('Weight', 'bit-integrations'),
+
+    'Length' => __('Length', 'bit-integrations'),
+
+    'Width' => __('Width', 'bit-integrations'),
+
+    'Height' => __('Height', 'bit-integrations'),
+
+    'Variation Image URL' => __('Variation Image URL', 'bit-integrations'),
+
+    'Minimum Spend' => __('Minimum Spend', 'bit-integrations'),
+
+    'Maximum Spend' => __('Maximum Spend', 'bit-integrations'),
+
+    'Allowed Emails (comma separated)' => __('Allowed Emails (comma separated)', 'bit-integrations'),
+
+    'Usage Limit Per Coupon' => __('Usage Limit Per Coupon', 'bit-integrations'),
+
+    'Limit Usage to X Items' => __('Limit Usage to X Items', 'bit-integrations'),
+
+    'Parent Term ID' => __('Parent Term ID', 'bit-integrations'),
+
+    'Term ID' => __('Term ID', 'bit-integrations'),
+
+    'Attribute ID' => __('Attribute ID', 'bit-integrations'),
+
+    'Coupon Code or ID' => __('Coupon Code or ID', 'bit-integrations'),
+
+    'Regular Price' => __('Regular Price', 'bit-integrations'),
+
+    'Low Stock Threshold' => __('Low Stock Threshold', 'bit-integrations'),
+
+    'Tax Class' => __('Tax Class', 'bit-integrations'),
+
+    'External Product URL' => __('External Product URL', 'bit-integrations'),
+
+    'External Product Button Text' => __('External Product Button Text', 'bit-integrations'),
+
+    'Purchase Note' => __('Purchase Note', 'bit-integrations'),
+
+    'Menu Order' => __('Menu Order', 'bit-integrations'),
+
+    'Gallery Image URLs (comma separated)' => __('Gallery Image URLs (comma separated)', 'bit-integrations'),
+
+    'Product ID or SKU' => __('Product ID or SKU', 'bit-integrations'),
+
+    'Parent Product ID' => __('Parent Product ID', 'bit-integrations'),
+
+    'Attributes (e.g. Color: Red, Size: Large)' => __('Attributes (e.g. Color: Red, Size: Large)', 'bit-integrations'),
+
+    'Variation ID' => __('Variation ID', 'bit-integrations'),
+
+    'Terms (comma separated)' => __('Terms (comma separated)', 'bit-integrations'),
+
+    'Attribute Name' => __('Attribute Name', 'bit-integrations'),
+
+    'Attribute Values (comma separated)' => __('Attribute Values (comma separated)', 'bit-integrations'),
+
+    'Attribute Names (comma separated)' => __('Attribute Names (comma separated)', 'bit-integrations'),
+
+    'Body (HTML allowed)' => __('Body (HTML allowed)', 'bit-integrations'),
+
+    'Rating (1-5)' => __('Rating (1-5)', 'bit-integrations'),
 
     'Specific Order ID' => __('Specific Order ID', 'bit-integrations'),
 
@@ -12565,6 +13977,160 @@ $bit_integrations_i18n_strings = array(
 
     'All Orders' => __('All Orders', 'bit-integrations'),
 
+    'Brand' => __('Brand', 'bit-integrations'),
+
+    'Custom Ordering' => __('Custom Ordering', 'bit-integrations'),
+
+    'Name (Numeric)' => __('Name (Numeric)', 'bit-integrations'),
+
+    'Fixed Cart Discount' => __('Fixed Cart Discount', 'bit-integrations'),
+
+    'Fixed Product Discount' => __('Fixed Product Discount', 'bit-integrations'),
+
+    'Taxonomy' => __('Taxonomy', 'bit-integrations'),
+
+    'Exclude Products' => __('Exclude Products', 'bit-integrations'),
+
+    'Exclude Categories' => __('Exclude Categories', 'bit-integrations'),
+
+    'Catalog Visibility' => __('Catalog Visibility', 'bit-integrations'),
+
+    'Shop and Search Results' => __('Shop and Search Results', 'bit-integrations'),
+
+    'Shop Only' => __('Shop Only', 'bit-integrations'),
+
+    'Search Results Only' => __('Search Results Only', 'bit-integrations'),
+
+    'Allow Backorders' => __('Allow Backorders', 'bit-integrations'),
+
+    'Do Not Allow' => __('Do Not Allow', 'bit-integrations'),
+
+    'Allow, but Notify Customer' => __('Allow, but Notify Customer', 'bit-integrations'),
+
+    'Allow' => __('Allow', 'bit-integrations'),
+
+    'Tax Status' => __('Tax Status', 'bit-integrations'),
+
+    'Taxable' => __('Taxable', 'bit-integrations'),
+
+    'Shipping Only' => __('Shipping Only', 'bit-integrations'),
+
+    'Manage Stock' => __('Manage Stock', 'bit-integrations'),
+
+    'Sold Individually' => __('Sold Individually', 'bit-integrations'),
+
+    'Virtual' => __('Virtual', 'bit-integrations'),
+
+    'Allow Reviews' => __('Allow Reviews', 'bit-integrations'),
+
+    'Featured' => __('Featured', 'bit-integrations'),
+
+    'Brands' => __('Brands', 'bit-integrations'),
+
+    'Upsells' => __('Upsells', 'bit-integrations'),
+
+    'Cross-sells' => __('Cross-sells', 'bit-integrations'),
+
+    'Stock Operation' => __('Stock Operation', 'bit-integrations'),
+
+    'Set Stock To' => __('Set Stock To', 'bit-integrations'),
+
+    'Increase Stock By' => __('Increase Stock By', 'bit-integrations'),
+
+    'Decrease Stock By' => __('Decrease Stock By', 'bit-integrations'),
+
+    'Find Product By' => __('Find Product By', 'bit-integrations'),
+
+    'Product ID, then SKU' => __('Product ID, then SKU', 'bit-integrations'),
+
+    'Default Sort Order' => __('Default Sort Order', 'bit-integrations'),
+
+    'Enable Archives' => __('Enable Archives', 'bit-integrations'),
+
+    'Allow Free Shipping' => __('Allow Free Shipping', 'bit-integrations'),
+
+    'Note to Customer' => __('Note to Customer', 'bit-integrations'),
+
+    'Show the note to the customer and email it to them' => __('Show the note to the customer and email it to them', 'bit-integrations'),
+
+    'Shipping Same as Billing' => __('Shipping Same as Billing', 'bit-integrations'),
+
+    'Copy the mapped billing address to the shipping address' => __('Copy the mapped billing address to the shipping address', 'bit-integrations'),
+
+    'Remove Sale Price' => __('Remove Sale Price', 'bit-integrations'),
+
+    'End the current sale; a mapped sale price is ignored' => __('End the current sale; a mapped sale price is ignored', 'bit-integrations'),
+
+    'Give the attribute terms their own shop archive pages' => __('Give the attribute terms their own shop archive pages', 'bit-integrations'),
+
+    'Hide on Product Page' => __('Hide on Product Page', 'bit-integrations'),
+
+    'Leave the attribute out of the Additional Information tab' => __('Leave the attribute out of the Additional Information tab', 'bit-integrations'),
+
+    'Used for Variations' => __('Used for Variations', 'bit-integrations'),
+
+    'Let variable products build variations from it' => __('Let variable products build variations from it', 'bit-integrations'),
+
+    'Needs a free shipping method that requires a coupon' => __('Needs a free shipping method that requires a coupon', 'bit-integrations'),
+
+    'The coupon cannot be combined with other coupons' => __('The coupon cannot be combined with other coupons', 'bit-integrations'),
+
+    'The coupon does not apply to items on sale' => __('The coupon does not apply to items on sale', 'bit-integrations'),
+
+    'Replace Existing Emails' => __('Replace Existing Emails', 'bit-integrations'),
+
+    'Keep only the mapped emails instead of adding them to the list' => __('Keep only the mapped emails instead of adding them to the list', 'bit-integrations'),
+
+    'Verified Owner' => __('Verified Owner', 'bit-integrations'),
+
+    'Mark the reviewer as a verified buyer' => __('Mark the reviewer as a verified buyer', 'bit-integrations'),
+
+    'Approve Review' => __('Approve Review', 'bit-integrations'),
+
+    'Publish the review right away' => __('Publish the review right away', 'bit-integrations'),
+
+    'Approve the review if it is pending' => __('Approve the review if it is pending', 'bit-integrations'),
+
+    'Customer Field Map can\'t be empty' => __('Customer Field Map can\'t be empty', 'bit-integrations'),
+
+    'Product Field Map can\'t be empty' => __('Product Field Map can\'t be empty', 'bit-integrations'),
+
+    /* translators: %s: placeholder */
+    '%s is required' => __('%s is required', 'bit-integrations'),
+
+    'Change Status Field Map can\'t be empty' => __('Change Status Field Map can\'t be empty', 'bit-integrations'),
+
+    'To use WooCommerce integration, make sure the WooCommerce plugin is installed and active on your site.' => __('To use WooCommerce integration, make sure the WooCommerce plugin is installed and active on your site.', 'bit-integrations'),
+
+    'Flexible Checkout Fields are a feature available in the Pro version.' => __('Flexible Checkout Fields are a feature available in the Pro version.', 'bit-integrations'),
+
+    'Choose a WooCommerce field in every row, or remove the empty row' => __('Choose a WooCommerce field in every row, or remove the empty row', 'bit-integrations'),
+
+    /* translators: %s: placeholder */
+    'Map a value for %s' => __('Map a value for %s', 'bit-integrations'),
+
+    'Subscription product refreshed' => __('Subscription product refreshed', 'bit-integrations'),
+
+    'Failed to fetching subscription product. please try again' => __('Failed to fetching subscription product. please try again', 'bit-integrations'),
+
+    'WooCommerce Fields' => __('WooCommerce Fields', 'bit-integrations'),
+
+    'Map File Upload Fields' => __('Map File Upload Fields', 'bit-integrations'),
+
+    'Map Line Items Fields' => __('Map Line Items Fields', 'bit-integrations'),
+
+    'WooCommerce Line Items Fields' => __('WooCommerce Line Items Fields', 'bit-integrations'),
+
+    'Could not load the list. Try the refresh button.' => __('Could not load the list. Try the refresh button.', 'bit-integrations'),
+
+    'Keep current' => __('Keep current', 'bit-integrations'),
+
+    'Optional' => __('Optional', 'bit-integrations'),
+
+    'Select...' => __('Select...', 'bit-integrations'),
+
+    'Refresh list' => __('Refresh list', 'bit-integrations'),
+
     'Filter:' => __('Filter:', 'bit-integrations'),
 
     'Select Filter Type' => __('Select Filter Type', 'bit-integrations'),
@@ -12574,14 +14140,6 @@ $bit_integrations_i18n_strings = array(
     'Select Order Change Type' => __('Select Order Change Type', 'bit-integrations'),
 
     'Fetch All Subscription product' => __('Fetch All Subscription product', 'bit-integrations'),
-
-    'WooCommerce Fields' => __('WooCommerce Fields', 'bit-integrations'),
-
-    'Map File Upload Fields' => __('Map File Upload Fields', 'bit-integrations'),
-
-    'Map Line Items Fields' => __('Map Line Items Fields', 'bit-integrations'),
-
-    'WooCommerce Line Items Fields' => __('WooCommerce Line Items Fields', 'bit-integrations'),
 
     'Please select a Campaign' => __('Please select a Campaign', 'bit-integrations'),
 
@@ -12709,8 +14267,6 @@ $bit_integrations_i18n_strings = array(
 
     'Old Role' => __('Old Role', 'bit-integrations'),
 
-    'Menu Order' => __('Menu Order', 'bit-integrations'),
-
     'Comment Status (open/closed)' => __('Comment Status (open/closed)', 'bit-integrations'),
 
     'Post Password' => __('Post Password', 'bit-integrations'),
@@ -12725,8 +14281,6 @@ $bit_integrations_i18n_strings = array(
 
     'Tag ID' => __('Tag ID', 'bit-integrations'),
 
-    'Taxonomy' => __('Taxonomy', 'bit-integrations'),
-
     'Term (ID or slug)' => __('Term (ID or slug)', 'bit-integrations'),
 
     'Tags (comma separated IDs/slugs)' => __('Tags (comma separated IDs/slugs)', 'bit-integrations'),
@@ -12738,8 +14292,6 @@ $bit_integrations_i18n_strings = array(
     'Media ID' => __('Media ID', 'bit-integrations'),
 
     'Post Types (comma separated)' => __('Post Types (comma separated)', 'bit-integrations'),
-
-    'Term ID' => __('Term ID', 'bit-integrations'),
 
     'Field (id/name/slug)' => __('Field (id/name/slug)', 'bit-integrations'),
 
@@ -12881,10 +14433,6 @@ $bit_integrations_i18n_strings = array(
 
     'The events did not load. Try again.' => __('The events did not load. Try again.', 'bit-integrations'),
 
-    'The users are loaded.' => __('The users are loaded.', 'bit-integrations'),
-
-    'The users did not load. Try again.' => __('The users did not load. Try again.', 'bit-integrations'),
-
     'The objects are loaded.' => __('The objects are loaded.', 'bit-integrations'),
 
     'The objects did not load. Try again.' => __('The objects did not load. Try again.', 'bit-integrations'),
@@ -12919,19 +14467,11 @@ $bit_integrations_i18n_strings = array(
 
     'Delete Reservation' => __('Delete Reservation', 'bit-integrations'),
 
-    'Start Time' => __('Start Time', 'bit-integrations'),
-
     'Total Guest' => __('Total Guest', 'bit-integrations'),
-
-    'End Time' => __('End Time', 'bit-integrations'),
-
-    'Table Name' => __('Table Name', 'bit-integrations'),
 
     'Branch ID' => __('Branch ID', 'bit-integrations'),
 
     'Branch Name' => __('Branch Name', 'bit-integrations'),
-
-    'Reservation ID' => __('Reservation ID', 'bit-integrations'),
 
     'To use WPCafe integration, make sure the WPCafe plugin is installed and active on your site.' => __('To use WPCafe integration, make sure the WPCafe plugin is installed and active on your site.', 'bit-integrations'),
 
@@ -12954,8 +14494,6 @@ $bit_integrations_i18n_strings = array(
     'Refresh WP Courseware Courses' => __('Refresh WP Courseware Courses', 'bit-integrations'),
 
     'WP Courseware Fields' => __('WP Courseware Fields', 'bit-integrations'),
-
-    'Add Row' => __('Add Row', 'bit-integrations'),
 
     'To use wpDataTables integration, make sure the wpDataTables plugin is installed and active on your site.' => __('To use wpDataTables integration, make sure the wpDataTables plugin is installed and active on your site.', 'bit-integrations'),
 
@@ -13103,8 +14641,6 @@ $bit_integrations_i18n_strings = array(
 
     'WPForo Fields' => __('WPForo Fields', 'bit-integrations'),
 
-    'Update Booking Customer' => __('Update Booking Customer', 'bit-integrations'),
-
     'Update Booking Note' => __('Update Booking Note', 'bit-integrations'),
 
     'Mark Payment Complete' => __('Mark Payment Complete', 'bit-integrations'),
@@ -13141,33 +14677,15 @@ $bit_integrations_i18n_strings = array(
 
     'Room ID' => __('Room ID', 'bit-integrations'),
 
-    'Check-in Date' => __('Check-in Date', 'bit-integrations'),
-
-    'Check-out Date' => __('Check-out Date', 'bit-integrations'),
-
     'Room Quantity' => __('Room Quantity', 'bit-integrations'),
-
-    'Adults' => __('Adults', 'bit-integrations'),
-
-    'Children' => __('Children', 'bit-integrations'),
-
-    'Customer Address' => __('Customer Address', 'bit-integrations'),
-
-    'Customer City' => __('Customer City', 'bit-integrations'),
 
     'Customer State' => __('Customer State', 'bit-integrations'),
 
     'Customer Postal Code' => __('Customer Postal Code', 'bit-integrations'),
 
-    'Customer Country' => __('Customer Country', 'bit-integrations'),
-
     'Valid From' => __('Valid From', 'bit-integrations'),
 
     'Valid Until' => __('Valid Until', 'bit-integrations'),
-
-    'Minimum Spend' => __('Minimum Spend', 'bit-integrations'),
-
-    'Maximum Spend' => __('Maximum Spend', 'bit-integrations'),
 
     'Room Name' => __('Room Name', 'bit-integrations'),
 
@@ -13269,8 +14787,6 @@ $bit_integrations_i18n_strings = array(
 
     'Skip the trash and delete the coupon permanently.' => __('Skip the trash and delete the coupon permanently.', 'bit-integrations'),
 
-    'Featured' => __('Featured', 'bit-integrations'),
-
     'Add the room to the featured list.' => __('Add the room to the featured list.', 'bit-integrations'),
 
     'Add the room to the featured list or remove it.' => __('Add the room to the featured list or remove it.', 'bit-integrations'),
@@ -13297,8 +14813,6 @@ $bit_integrations_i18n_strings = array(
 
     'Save the review as pending. Clear it to approve the review.' => __('Save the review as pending. Clear it to approve the review.', 'bit-integrations'),
 
-    'Some field map rows are empty. Map each row or remove it.' => __('Some field map rows are empty. Map each row or remove it.', 'bit-integrations'),
-
     'Install and activate the WP Hotel Booking plugin to use this integration.' => __('Install and activate the WP Hotel Booking plugin to use this integration.', 'bit-integrations'),
 
     'Rooms fetched successfully.' => __('Rooms fetched successfully.', 'bit-integrations'),
@@ -13317,10 +14831,6 @@ $bit_integrations_i18n_strings = array(
 
     'Could not fetch the room types. Try again.' => __('Could not fetch the room types. Try again.', 'bit-integrations'),
 
-    'Payment methods fetched successfully.' => __('Payment methods fetched successfully.', 'bit-integrations'),
-
-    'Could not fetch the payment methods. Try again.' => __('Could not fetch the payment methods. Try again.', 'bit-integrations'),
-
     'Room is not selected. Select a room.' => __('Room is not selected. Select a room.', 'bit-integrations'),
 
     'Booking status is not selected. Select a status.' => __('Booking status is not selected. Select a status.', 'bit-integrations'),
@@ -13331,15 +14841,11 @@ $bit_integrations_i18n_strings = array(
 
     'Extras are not selected. Select at least one extra.' => __('Extras are not selected. Select at least one extra.', 'bit-integrations'),
 
-    'Action is not selected. Select an action.' => __('Action is not selected. Select an action.', 'bit-integrations'),
-
     'Room:' => __('Room:', 'bit-integrations'),
 
     'Refresh Rooms' => __('Refresh Rooms', 'bit-integrations'),
 
     'Booking Status:' => __('Booking Status:', 'bit-integrations'),
-
-    'Refresh Coupons' => __('Refresh Coupons', 'bit-integrations'),
 
     'Extras:' => __('Extras:', 'bit-integrations'),
 
@@ -13395,8 +14901,6 @@ $bit_integrations_i18n_strings = array(
 
     'Calendar Name' => __('Calendar Name', 'bit-integrations'),
 
-    'End Date (YYYY-MM-DD)' => __('End Date (YYYY-MM-DD)', 'bit-integrations'),
-
     'To use WP Simple Booking Calendar integration, make sure the WP Simple Booking Calendar plugin is installed and active on your site.' => __('To use WP Simple Booking Calendar integration, make sure the WP Simple Booking Calendar plugin is installed and active on your site.', 'bit-integrations'),
 
     'All calendars fetched successfully' => __('All calendars fetched successfully', 'bit-integrations'),
@@ -13429,15 +14933,11 @@ $bit_integrations_i18n_strings = array(
 
     'WP Simple Booking Calendar Fields' => __('WP Simple Booking Calendar Fields', 'bit-integrations'),
 
-    'Update Table' => __('Update Table', 'bit-integrations'),
-
     'Add Row to Table' => __('Add Row to Table', 'bit-integrations'),
 
     'Table Title' => __('Table Title', 'bit-integrations'),
 
     'Table Content' => __('Table Content', 'bit-integrations'),
-
-    'Table ID' => __('Table ID', 'bit-integrations'),
 
     'Skip the trash — cannot be undone' => __('Skip the trash — cannot be undone', 'bit-integrations'),
 
@@ -13562,10 +15062,6 @@ $bit_integrations_i18n_strings = array(
     'Incident' => __('Incident', 'bit-integrations'),
 
     'End User' => __('End User', 'bit-integrations'),
-
-    'Admin' => __('Admin', 'bit-integrations'),
-
-    'Brand' => __('Brand', 'bit-integrations'),
 
     'Ticket Form' => __('Ticket Form', 'bit-integrations'),
 
@@ -14777,10 +16273,6 @@ $bit_integrations_i18n_strings = array(
 
     'item' => __('item', 'bit-integrations'),
 
-    'Disable' => __('Disable', 'bit-integrations'),
-
-    'Enable' => __('Enable', 'bit-integrations'),
-
     'Do you want to change these' => __('Do you want to change these', 'bit-integrations'),
 
     'status' => __('status', 'bit-integrations'),
@@ -14972,8 +16464,6 @@ $bit_integrations_i18n_strings = array(
     'Connections' => __('Connections', 'bit-integrations'),
 
     'Search connections...' => __('Search connections...', 'bit-integrations'),
-
-    'Delete Connection' => __('Delete Connection', 'bit-integrations'),
 
     'All Action' => __('All Action', 'bit-integrations'),
 

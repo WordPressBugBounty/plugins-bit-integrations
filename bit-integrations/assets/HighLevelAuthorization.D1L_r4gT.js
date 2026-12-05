@@ -1,0 +1,22 @@
+var P=Object.defineProperty,S=Object.defineProperties;var G=Object.getOwnPropertyDescriptors;var A=Object.getOwnPropertySymbols;var L=Object.prototype.hasOwnProperty,E=Object.prototype.propertyIsEnumerable;var $=(e,t,o)=>t in e?P(e,t,{enumerable:!0,configurable:!0,writable:!0,value:o}):e[t]=o,m=(e,t)=>{for(var o in t||(t={}))L.call(t,o)&&$(e,o,t[o]);if(A)for(var o of A(t))E.call(t,o)&&$(e,o,t[o]);return e},f=(e,t)=>S(e,G(t));var I=(e,t,o)=>new Promise((c,u)=>{var h=r=>{try{a(o.next(r))}catch(l){u(l)}},g=r=>{try{a(o.throw(r))}catch(l){u(l)}},a=r=>r.done?c(r.value):Promise.resolve(r.value).then(h,g);a((o=o.apply(e,t)).next())});import{i as k,e as D,j as H,_ as i}from"./main.2.11.3.js";import{b as _}from"./react-router.Cjqp88X1.js";import{A as w}from"./AddNewConnection.D35AYo7S.js";import{A as x}from"./Authorization.D2ZQnfGa.js";import{t as T}from"./TutorialLink.atSNv4Jz.js";import{g as V}from"./ProUtilHelpers.ruQyXy_m.js";import{g as C}from"./connectionApi.Cl09bAnj.js";import"./react-vendor.Ba5WlruO.js";import"./Note.DCcgeMAv.js";import"./SnackMsg.BDiUTalL.js";import"./ConfirmModal.7lUt-Rgl.js";import"./oauthHelper.CJcUVO6J.js";import"./BackIcn.DlV9GUug.js";import"./Integrations.J8kHJbS4.js";import"./Table.SMhLZ7Q3.js";import"./index.Jn2EQPjM.js";import"./InfoIcn.ztlGoH54.js";function et({highLevelConf:e,setHighLevelConf:t,step:o,setstep:c,isInfo:u}){var v;const h=k(D),{isPro:g}=h,a=_.useCallback(n=>I(null,null,function*(){var y,d;if(!n)return;const s=yield C(n),p=s!=null&&s.success?(d=(y=s==null?void 0:s.data)==null?void 0:y.data)==null?void 0:d.auth_details:null;p&&t(b=>f(m({},b),{version:p.version||b.version||"v1",location_id:p.location_id||b.location_id||""}))}),[t]),r=_.useCallback(n=>{c(n)},[c]),l=g?[{value:"v1",label:"HighLevel API V1"},{value:"v2",label:"HighLevel API V2"}]:[{value:"v1",label:V("HighLevel API V1")}];return H.jsx(x,{config:e,setConfig:t,step:o,setStep:r,isInfo:u,tutorialTitle:"HighLevel",tutorialLinks:((v=T)==null?void 0:v.highLevel)||{},authDetails:{authType:w.BEARER_TOKEN,apiEndpoint:n=>(n==null?void 0:n.version)==="v2"?`https://services.leadconnectorhq.com/locations/${(n==null?void 0:n.location_id)||""}`:"https://rest.gohighlevel.com/v1/contacts/?limit=1",method:"GET",headers:n=>m({Accept:"application/json"},(n==null?void 0:n.version)==="v2"?{Version:"2021-07-28"}:{}),extraFields:[{name:"version",label:i("Select Version","bit-integrations"),required:!0,type:"select",placeholder:i("Select Version","bit-integrations"),options:l},...g?[{name:"location_id",label:i("Location ID","bit-integrations"),required:!1,placeholder:i("Location ID...","bit-integrations")}]:[]]},noteDetails:{note:j(e==null?void 0:e.version)},onConnectionSelected:a})}const j=e=>e!=="v2"?`
+            <h4>${i("Get GoHighLevel Api Key","bit-integrations")}</h4>
+            <ul>
+                <li>${i("First go to your GoHighLevel sub account settings then business profile tab","bit-integrations")}.</li>
+                <li>${i("Copy the the API key.","bit-integrations")}</li>
+                <li>${i("You can also get the API key from Agency view. Navigate to settings then API keys tab.","bit-integrations")}</li>
+            </ul>`:`
+            <h4>${i("Get GoHighLevel Location ID","bit-integrations")}</h4>
+            <ul>
+                <li>${i("From the Sub-Account Dashboard, go to Settings in lower right-hand corner","bit-integrations")}.</li>
+                <li>${i("Select Business Profile on the left-side navigation bar.","bit-integrations")}</li>
+                <li>${i("The Location ID will be visible as shown in General Information.","bit-integrations")}</li>
+                <li>${i("Copy the location ID.","bit-integrations")}</li>
+            </ul>
+            <h4>${i("Get GoHighLevel Api Key","bit-integrations")}</h4>
+            <ul>
+                <li>${i("First go to your GoHighLevel sub account settings then Private Integration tab","bit-integrations")}.</li>
+                <li>${i('Click on "Create new Integration"',"bit-integrations")}</li>
+                <li>${i("Give your Private Integration a name and description to help you and your team identify what it's for.","bit-integrations")}</li>
+                <li>${i("Select the scopes/permissions that you want the private integration to have access to on your agency  account. Ensure that you are selecting only the required scopes for better data security.","bit-integrations")}</li>
+                <li>${i("Copy the token generated.","bit-integrations")}</li>
+            </ul>`;export{et as default};

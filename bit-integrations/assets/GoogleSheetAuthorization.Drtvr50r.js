@@ -1,9 +1,0 @@
-import{_ as t,j as l}from"./main.2.11.2.js";import{A as p}from"./AddNewConnection.CLV53GR3.js";import{t as g}from"./TutorialLink.Oy1FMXQf.js";import{A as h}from"./Authorization.DR9BD_qC.js";import"./react-router.BiLdldC0.js";import"./react-vendor.BZTAuXQx.js";import"./connectionApi.C_ryzB0o.js";import"./Note.CoVRkswr.js";import"./SnackMsg.d5YTe8np.js";import"./ConfirmModal.C9Haol4P.js";import"./oauthHelper.Bg6_iubl.js";import"./BackIcn.C1HSEhnh.js";import"./Integrations.BX3a9tQU.js";import"./Table.B5lqTWhE.js";import"./index.Cj5suhk1.js";import"./InfoIcn._xVTl6JW.js";function C({sheetConf:e,setSheetConf:i,step:r,setstep:n,isInfo:a}){var o;const s=`
-    <h4>${t("Google Sheets OAuth setup","bit-integrations")}</h4>
-    <ul>
-      <li>${t("Visit","bit-integrations")} <a href="https://console.developers.google.com/apis/credentials" target="_blank" rel="noreferrer">${t("Google API Console","bit-integrations")}</a> ${t("to get your credentials.","bit-integrations")}</li>
-      <li>${t("Create OAuth client in Google API Console.","bit-integrations")}</li>
-      <li>${t("Set homepage and redirect URI exactly from integration settings.","bit-integrations")}</li>
-      <li>${t("Enable Google Drive API and authorize with required scope.","bit-integrations")}</li>
-    </ul>
-  `;return l.jsx(h,{config:e,setConfig:i,step:r,setStep:n,isInfo:a,tutorialTitle:"Google Sheets",tutorialLinks:((o=g)==null?void 0:o.googleSheet)||{},authDetails:{authType:p.OAUTH2,grantType:"authorization_code",clientAuthentication:"body",authCodeEndpoint:{url:"https://accounts.google.com/o/oauth2/v2/auth",queryParams:{access_type:"offline",prompt:"consent",scope:"https://www.googleapis.com/auth/drive"}},tokenEndpoint:{url:"https://oauth2.googleapis.com/token",method:"POST"},refreshTokenUrl:"https://oauth2.googleapis.com/token"},noteDetails:{note:s}})}export{C as default};

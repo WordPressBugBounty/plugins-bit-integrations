@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'bitapps/bit-integrations',
-        'pretty_version' => '2.11.2',
-        'version' => '2.11.2.0',
-        'reference' => '3d6e11dc7fa1104888d13755b757c20bc296566d',
+        'pretty_version' => '2.11.3',
+        'version' => '2.11.3.0',
+        'reference' => '56eff5d4ddb31d7f92de3ee336004626408e83d5',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'bitapps/bit-integrations' => array(
-            'pretty_version' => '2.11.2',
-            'version' => '2.11.2.0',
-            'reference' => '3d6e11dc7fa1104888d13755b757c20bc296566d',
+            'pretty_version' => '2.11.3',
+            'version' => '2.11.3.0',
+            'reference' => '56eff5d4ddb31d7f92de3ee336004626408e83d5',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
